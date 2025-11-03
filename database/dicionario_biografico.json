@@ -1,6 +1,7 @@
 {
   "ANGELINA, domestica": {
     "id": "angelina-anonimo",
+    "gender": "f",
     "descriptions": [
       "domestica della Schwartz"
     ],
@@ -16,6 +17,7 @@
   },
   "ABBA, GIUSEPPE CESARE": {
     "id": "abba-giuseppe",
+    "gender": "m",
     "descriptions": [
       "(1838-1910), già combattente nel 1859 e nel 1860, nel 1866 si distingue col grado di capitano a Monte Suello e a Bezzecca; come scrittore celebrerà in una lunga serie di volumi l'epopea garibaldina"
     ],
@@ -37,6 +39,7 @@
   },
   "ABREU, PEDRO FRANCISCO DE": {
     "id": "abreu-pedro",
+    "gender": "m",
     "descriptions": [
       "colonnello dell'Impero brasiliano, più comunemente noto con il nome di Chico Pedro e col soprannome di Moringue"
     ],
@@ -51,6 +54,7 @@
   },
   "ACCAME, NICCOLÒ": {
     "id": "accame-niccolò",
+    "gender": "m",
     "descriptions": [
       "(Pietra Ligure 1817-San Pier d'Arena 1867) poeta, esule in Francia dopo la condanna a morte in contumacia per essere stato segretario del Governo Provvisorio di Genova nel 1849"
     ],
@@ -66,6 +70,7 @@
   },
   "ACCOSTANZO, ENRICO": {
     "id": "accostanzo-enrico",
+    "gender": "m",
     "descriptions": [
       "agli inizi degli anni 60 svolge attività politica per la promozione dell'associazionismo democratico tra Genova e Torino"
     ],
@@ -80,6 +85,7 @@
   },
   "ACERBI SECCHI, ANGELICA": {
     "id": "acerbi-angelica",
+    "gender": "f",
     "descriptions": [
       "moglie di Giovanni"
     ],
@@ -95,6 +101,7 @@
   },
   "ACERBI, GIOVANNI": {
     "id": "acerbi-giovanni",
+    "gender": "m",
     "descriptions": [
       "mazziniano, partecipò alle Cinque Giornate di Milano ed alla difesa di Venezia nel 1849. Capo dell'intendenza dei Mille e dell'E.M., (cfr. vol. VI)",
       "(Castelgoffredo 1825-Firenze 1869) partecipò fin da giovane all'attività cospirativa e alla difesa della repubblica di Venezia. Coinvolto nel moto milanese del 6 febbraio 1853 fu costretto all'esilio. Tornato in Italia nel 1859, l'anno successivo fu responsabile all'Intendenza dell'E.M., passando poi nelle file dell'esercito regolare. Nel 1862 fu processato e assolto dall'accusa di aver preso parte all'arruolamento di volontari.",
@@ -218,6 +225,7 @@
   },
   "ACERBI, TOMMASO": {
     "id": "acerbi-tommaso",
+    "gender": "m",
     "descriptions": [
       "Fratello di Giovanni"
     ],
@@ -232,6 +240,7 @@
   },
   "ACOLLAS, ÉMILE": {
     "id": "acollas-émile",
+    "gender": "m",
     "descriptions": [
       "(1826-1891), giurista e uomo politico francese di convincimenti democratici, promosse nel 1867 la convocazione del I Congresso ginevrino della pace",
       "(1826-1891), giurista e uomo politico francese di convincimenti democratici"
@@ -253,6 +262,7 @@
   },
   "ACOSTA, LUÍS PAULINO": {
     "id": "acosta-luís",
+    "gender": "m",
     "descriptions": [
       "argentino, sindaco di Gualeguaychu"
     ],
@@ -267,6 +277,7 @@
   },
   "ACROLLES": {
     "id": "acrolles-anonimo",
+    "gender": "m",
     "descriptions": [
       "intendente dell'armata dei Vosgi"
     ],
@@ -303,6 +314,7 @@
   },
   "ADAMI, GUALTIERO": {
     "id": "adami-gualtiero",
+    "gender": "m",
     "descriptions": [
       "nato a Livorno nel 1838, tenente nei Cacciatori degli Appenini, aveva fatto parte della commissione inviata a Vittorio Emanuele II per offrirgli un reggimento di volontari"
     ],
@@ -317,6 +329,7 @@
   },
   "ADAMI, PIETRO": {
     "id": "adami-pietro",
+    "gender": "m",
     "descriptions": [
       "(Livorno 1812-Pisa 1898) banchiere, finanziò l'impresa dei Mille ed ottenne, con Adriano Lemmi, la concessione delle ferrovie siciliane e in seguito di tutta l'Italia meridionale, ma dovette poi rinunciarvi, (cfr. vol. VI)",
       "(Livorno 1812-Pisa 1898) banchiere, coinvolto nella rivoluzione toscana nel 1848, dovette in seguito a questi fatti riparare in esilio. Nel 1858 si avvicinò ai moderati. Finanziò l'impresa dei Mille, ed ottenne la concessione delle ferrovie siciliane e poi, in società col Lemmi, per tutto il Mezzogiorno d'ltalia, ma dovette rinunciare all'una e all'altra"
@@ -344,6 +357,7 @@
   },
   "ADAMOLI PRINELLI, LUCIA": {
     "id": "adamoli-lucia",
+    "gender": "f",
     "descriptions": [
       "(1818-1864), moglie di Domenico"
     ],
@@ -358,6 +372,7 @@
   },
   "ADAMOLI, DOMENICO": {
     "id": "adamoli-domenico",
+    "gender": "m",
     "descriptions": [
       "(Varese 1813-Besozzo 1876) amicissimo di Garibaldi, da lui ospitato più volte; col figlio Giulio partecipò alla guerra del 1859",
       "(1813-1876), ricco possidente, ospitò Garibaldi nella sua villa nel 1862 e alla vigilia della guerra del 1866; nel 1864 perse la moglie, la bellissima Lucia Prinelli"
@@ -379,6 +394,7 @@
   },
   "ADAMOLI, GIULIO": {
     "id": "adamoli-giulio",
+    "gender": "m",
     "descriptions": [
       "(1840-1926), figlio di Domenico, nel 1860 si era dimesso dall'Esercito per prender parte alla liberazione del Mezzogiorno; presente sull'Aspromonte nel 1862, combatté ancora coi garibaldini nel 1859."
     ],
@@ -405,6 +421,7 @@
   },
   "ADEMOLLO, CARLO": {
     "id": "ademollo-carlo",
+    "gender": "m",
     "descriptions": [
       "9 ottobre 1842 - ivi, 15 giugno 1911) pittore di scene di guerra, illustratore dei luoghi ove si svolsero le patrie battaglie, riprodusse nei suoi quadri i più importanti episodi della guerra del 1859. Nel 1866 fu nominato pittore dell'Armata Italiana",
       "(1826-1911), pittore, volontario nel 1859 e nel 1866, dipinse con il suo stile accademico molti quadri di soggetto garibaldino. Fu anche autore di molti ritratti, tra cui si segnalano quello di Garibaldi e i due dedicati a Enrico e Giovanni Cairoti (vedi vol. VIII)",
@@ -435,6 +452,7 @@
   },
   "ADEMOLLO, GIOVANNI": {
     "id": "ademollo-giovanni",
+    "gender": "m",
     "descriptions": [
       "(1824-1911), pittore"
     ],
@@ -449,6 +467,7 @@
   },
   "ADUCCI, PIO": {
     "id": "aducci-pio",
+    "gender": "m",
     "descriptions": [
       "esponente della massoneria triestina"
     ],
@@ -463,6 +482,7 @@
   },
   "AERLY DUNAND, VIRGINIA": {
     "id": "aerly-virginia",
+    "gender": "f",
     "descriptions": [],
     "occurrences": [
       {
@@ -476,6 +496,7 @@
   },
   "AFAN DE RIVERA, GAETANO (Palermo 1816-Trieste 1870)": {
     "id": "afan-gaetano",
+    "gender": "m",
     "descriptions": [
       "di antica nobiltà, maresciallo di campo nell'esercito delle Due Sicilie, combattè contro Garibaldi per tutta la campagna; fedele al suo Re, seguì Francesco II in esilio"
     ],
@@ -490,6 +511,7 @@
   },
   "AGAZZI, ALBERTO": {
     "id": "agazzi-alberto",
+    "gender": "m",
     "descriptions": [
       "ALBERTO AGAZZI, Gabriele Camozzi ed uno scritto di Garibaldi su Goffredo Mameli, in Studi Garibaldini, a. I, 1960"
     ],
@@ -543,6 +565,7 @@
   },
   "AGNELLO, DOMENICO": {
     "id": "agnello-domenico",
+    "gender": "m",
     "descriptions": [
       "massone siciliano aderente al Grande Oriente palermitano"
     ],
@@ -557,6 +580,7 @@
   },
   "AGNENI, EUGENIO": {
     "id": "agneni-eugenio",
+    "gender": "m",
     "descriptions": [
       "componente del Centro dell'emigrazione romana"
     ],
@@ -571,6 +595,7 @@
   },
   "AGNETTA, CARMELO": {
     "id": "agnetta-carmelo",
+    "gender": "m",
     "descriptions": [
       "(Caserta 1823-Massa Carrara 1889) di famiglia trapanese, salpò il 25 maggio con l'Utile giungendo in Sicilia il 1° giugno al comando di 69 patrioti. Si scontrò duramente con Bixio (cfr. vol. VI)",
       "di famiglia siciliana, fu attivo fin dal 184 7 nelle cospirazioni isolane. Nel 1860 al comando dell'Utile condusse in Sicilia nuovi volontari in una fase delicata dello scontro militare. Ebbe un duro contrasto personale con Bixio. Dal 1862 segui la carnera amministrativa pervenendo alla prefettura"
@@ -600,6 +625,7 @@
   },
   "AGRATI, CARLO": {
     "id": "agrati-carlo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -611,10 +637,11 @@
       }
     ]
   },
-  "AGRESTI, FILIPPO (Napoli 1798-ivi 1862)": {
+  "AGRESTI, FILIPPO": {
     "id": "agresti-filippo",
+    "gender": "m",
     "descriptions": [
-      "condannato a morte nel 1850, la pena gli fu commutata nell'ergastolo e venne liberato nel 1860 (cfr. vol. VII)",
+      "(Napoli 1798-ivi 1862)condannato a morte nel 1850, la pena gli fu commutata nell'ergastolo e venne liberato nel 1860 (cfr. vol. VII)",
       "(1798-1862) implicato nei moti del 1820 fu costretto all'esilio cui potè porre termme solo nel 1860. di nuovo attivo nel mondo politico napoletano, mori poco dopo"
     ],
     "occurrences": [
@@ -634,6 +661,7 @@
   },
   "AGUIAR": {
     "id": "aguiar-ordinanza",
+    "gender": "m",
     "descriptions": [
       "ordinanza di Garibaldi"
     ],
@@ -648,6 +676,7 @@
   },
   "AGUIAR, FELIX EDUARDO": {
     "id": "aguiar-felix",
+    "gender": "m",
     "descriptions": [
       "generale uruguaiano, Capo dello Stato Maggiore generale degli eserciti alleati nella guerra contro Rosas"
     ],
@@ -664,6 +693,7 @@
   },
   "AIARDI, ALESSANDRO": {
     "id": "aiardi-alessandro",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -682,6 +712,7 @@
   },
   "AIROLDI, FELICE": {
     "id": "airoldi-felice",
+    "gender": "m",
     "descriptions": [
       "(Seriate 1825-Genova 1887) comandante di compagma dei C.d.A."
     ],
@@ -697,6 +728,7 @@
   },
   "ALA PONZONE, FILIPPO": {
     "id": "ala-filippo",
+    "gender": "m",
     "descriptions": [
       "(Milano 1814-Baden Baden 1895) marchese, elargi cospicui fondi a favore delle iniziative garibaldine"
     ],
@@ -713,6 +745,7 @@
   },
   "ALAGNA": {
     "id": "alagna-anonimo",
+    "gender": "m",
     "descriptions": [
       "raccomandato da Garibaldi per una sistemazione nella compagnia dell'armatore Rubattino"
     ],
@@ -727,6 +760,7 @@
   },
   "ALAGON, DOMINGO": {
     "id": "alagon-domingo",
+    "gender": "m",
     "descriptions": [
       "argentino, ammimstratore di Gualeguaychu"
     ],
@@ -741,6 +775,7 @@
   },
   "ALAZARD, JUAN": {
     "id": "alazard-juan",
+    "gender": "m",
     "descriptions": [
       "capitano della Flottiglia uruguaiana, al comando del golettino Legionario"
     ],
@@ -764,6 +799,7 @@
   },
   "ALBANESE VENINI, EMILIA": {
     "id": "albanese-emilia",
+    "gender": "f",
     "descriptions": [
       "vedova Ginami, moglie di Enrico",
       "vedova Ginami, moglie di Enrico"
@@ -787,6 +823,7 @@
   },
   "ALBANESE, CORRADO": {
     "id": "albanese-corrado",
+    "gender": "m",
     "descriptions": [
       "figlio di Enrico"
     ],
@@ -809,6 +846,7 @@
   },
   "ALBANESE, ENRICO": {
     "id": "albanese-enrico",
+    "gender": "m",
     "descriptions": [
       "(Palermo 1831-Napoli 1889) nel 1860 tenente medico dell'E.M. fu da allora intrinseco di Garibaldi, essendo del ristretto collegio medico che seguì al Varignano l'andamento della ferita e poi la convalescenza dell'illustre infermo",
       "1831 - Napoli, 1889), lil questo anno fece più volte visita a Garibaldi a Caprera, e fu politicamente attivo nella sua città, ove nel novembre fondò con altri amici il giornale L'Appello e operò in collegamento col nascente Comitato Centrale Unitario, vedi anche vol. VII",
@@ -907,6 +945,7 @@
   },
   "ALBARRAIN": {
     "id": "albarrain-anonimo",
+    "gender": "m",
     "descriptions": [
       "ufficiale argentino al seguito del gen. ;I>az"
     ],
@@ -921,6 +960,7 @@
   },
   "ALBERONI, PIETRO": {
     "id": "alberoni-pietro",
+    "gender": "m",
     "descriptions": [
       "tipografo editore bolognese"
     ],
@@ -935,6 +975,7 @@
   },
   "ALBERTARIO": {
     "id": "albertario-anonimo",
+    "gender": "m",
     "descriptions": [
       "fratelli di Genova"
     ],
@@ -949,6 +990,7 @@
   },
   "ALBERTI, TERESA": {
     "id": "alberti-teresa",
+    "gender": "f",
     "descriptions": [
       "giovane trentina di nobile famiglia e di sentimenti irredentisti"
     ],
@@ -963,6 +1005,7 @@
   },
   "ALBINI, AUGUSTO": {
     "id": "albini-augusto",
+    "gender": "m",
     "descriptions": [
       "(Genova 1830-Roma 1909) ammiraglio aveva già svolto importanti missioni nelle operazioni navali connesse alle campagne del 1860 nell'Italia meridionale e centrale. Nei giorni di Aspromonte fu incaricato di impedire il passaggio dei volontari dalla Sicilia sul continente, anche offrendo a Garibaldi l'opportumtà di ritirarsi dall'isola. Concluse la sua carriera come diplomatico"
     ],
@@ -978,6 +1021,7 @@
   },
   "ALBINI, GIACINTO": {
     "id": "albini-giacinto",
+    "gender": "m",
     "descriptions": [
       "(Napoli 1821-Potenza 1884) chirurgo, patriota e scrittore lucano; pro-dittatore della Lucania insieme a Mignogna"
     ],
@@ -992,6 +1036,7 @@
   },
   "ALBINOLA, GIOVANNI": {
     "id": "albinola-giovanni",
+    "gender": "m",
     "descriptions": [
       "(Viggiù 1809-New York 1883) condannato a morte nel 1834, dopo due anni di prigionia allo Spielberg fu deportato negli Stati Uniti, dove fece fortuna, aiutando poi gli italiani"
     ],
@@ -1006,6 +1051,7 @@
   },
   "ALCAÍN": {
     "id": "alcaín-comandante",
+    "gender": "m",
     "descriptions": [
       "comandante argentino fatto prigiomero nel novembre 1845, nei pressi di Salto, dal comandante Mundell"
     ],
@@ -1020,6 +1066,7 @@
   },
   "ALDER, THOMAS P.": {
     "id": "alder-thomas",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -1032,6 +1079,7 @@
   },
   "ALDISIO SAMMITO": {
     "id": "aldisio-anonimo",
+    "gender": "m",
     "descriptions": [
       "madre di Mario"
     ],
@@ -1046,6 +1094,7 @@
   },
   "ALDISIO SAMMITO, MARIO": {
     "id": "aldisio-mario",
+    "gender": "m",
     "descriptions": [
       "(Terranova 1835-ivi 1903) presidente dell'Emancipatrice della sua città in rapporto con i capi del movimento democratico, fu facondo scrittore di storia e diritto. Negli anni successivi fu tra i dirigenti del movimento dei fasci siciliani",
       "(Terranova 1835-ivi, 1903), vedi vol. VII",
@@ -1121,6 +1170,7 @@
   },
   "ALEMANNI, LUIGI": {
     "id": "alemanni-luigi",
+    "gender": "m",
     "descriptions": [
       "massone"
     ],
@@ -1135,6 +1185,7 @@
   },
   "ALESSANDRIA, GIUSEPPE PIGNONE DEL CARRETTO": {
     "id": "alessandria-giuseppe",
+    "gender": "m",
     "descriptions": [
       "il Principe di Alessandria, sindaco di Napoli dal 1857, si dimise all'arrivo di Garibaldi, abile amministratore fu poi consigliere comunale nel 1888-1"
     ],
@@ -1149,6 +1200,7 @@
   },
   "ALESSANDRINI": {
     "id": "alessandrini-anonimo",
+    "gender": "m",
     "descriptions": [
       "signora"
     ],
@@ -1163,6 +1215,7 @@
   },
   "ALESSANDRINI, RINALDO o REGINALDO": {
     "id": "alessandrini-rinaldo",
+    "gender": "m",
     "descriptions": [
       "romano, presidente del Comitato dell'Emigrazione romana a Pitigliano, raccolse fondi per i viennesi alluvionati"
     ],
@@ -1177,6 +1230,7 @@
   },
   "ALESSANDRO II": {
     "id": "alessandro-ii",
+    "gender": "m",
     "descriptions": [
       "il Zar di Russia, (1855-1881)"
     ],
@@ -1191,6 +1245,7 @@
   },
   "ALEXANDER": {
     "id": "alexander-anonimo",
+    "gender": "m",
     "descriptions": [
       "domestico di Garibaldi",
       "figla",
@@ -1222,6 +1277,7 @@
   },
   "ALFANO, ROCCO": {
     "id": "alfano-rocco",
+    "gender": "m",
     "descriptions": [
       "cospiratore palermitano, influente tra la gioventù della sua città, fu presentato al Generale, tramite Missori e Bruzzesi, da Mosto nel 1860. Fu poi attivo negli avvenimenti siciliani dell'estate del 1862 e tra i fondatori, col Friscia ed altri, nel gennaio del 1863, dell'Associazione democratica Italiana di Palermo"
     ],
@@ -1236,6 +1292,7 @@
   },
   "ALFIERI, CESARE": {
     "id": "alfieri-cesare",
+    "gender": "m",
     "descriptions": [
       "(Milano 1825-ivi 1900) capitano dei C.d.A., ferito a Varese, medaglia d'argento al V.M."
     ],
@@ -1252,6 +1309,7 @@
   },
   "ALFIERI, VITTORIO": {
     "id": "alfieri-vittorio",
+    "gender": "m",
     "descriptions": [
       "(Asti 1749-Firenze 1803) comunemente considerato nell'Ottocento e dopo, tra i grandi precursori delle idealità risorgimentali",
       "(1749-1803) poeta e autore di tragedie, nel Timoleone (1785) aveva svolto il tema del conflitto tra l'eroe che lotta per la libertà e il tiranno",
@@ -1302,6 +1360,7 @@
   },
   "ALIGHIERI, DANTE": {
     "id": "alighieri-dante-2",
+    "gender": "m",
     "descriptions": [
       "(Firenze 1265-Ravenna 1321) il sommo poeta autore della divina Commedia, 15",
       "il suo nome fu un mito risorgimentale",
@@ -1351,6 +1410,7 @@
   },
   "ALINARI, GIUSEPPE": {
     "id": "alinari-giuseppe",
+    "gender": "m",
     "descriptions": [
       "(1836-1890), fotografo",
       "(1836-1890), fotografo"
@@ -1379,6 +1439,7 @@
   },
   "ALLODI, CARLO": {
     "id": "allodi-carlo",
+    "gender": "m",
     "descriptions": [
       "esponente della comunità italiana di Costantinopoli e vice presidente della Società operaia italiana ivi costituitasi nel 1863"
     ],
@@ -1393,6 +1454,7 @@
   },
   "ALPI, DOMENICO": {
     "id": "alpi-domenico",
+    "gender": "m",
     "descriptions": [
       "scrittore"
     ],
@@ -1407,6 +1469,7 @@
   },
   "ALZATI, LUIGI": {
     "id": "alzati-luigi",
+    "gender": "m",
     "descriptions": [
       "sergente tra i volontari di Aspromonte, in quella circostanza fu ferito"
     ],
@@ -1421,6 +1484,7 @@
   },
   "AMADEI, GIUSEPPE": {
     "id": "amadei-giuseppe",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -1433,6 +1497,7 @@
   },
   "AMARI, MICHELE": {
     "id": "amari-michele",
+    "gender": "m",
     "descriptions": [
       "(Palermo 1806-Firenze 1889) storico, letterato e patriota. Nel 1842 dovette fuggire dalla Sicilia dopo la pubblicazione della sua Storza del Vespro; ministro parlamentare siciliano nel 1848-1849. di nuovo esule in Francia, rientrò in Italia nel 1860. Fu successivamente senatore, ministro della pubblica istruzione e docente universitario di lingua e letteratura araba"
     ],
@@ -1448,6 +1513,7 @@
   },
   "AMATO, ENRICO": {
     "id": "amato-enrico",
+    "gender": "m",
     "descriptions": [
       "palermitano, esule dalla Sicilia sul finire degli anni '50, tornò in patria con l' Utile, essendo impedito a partire con i Mille, insieme alla moglie, da una malattia improvvisa di quest'ultima. In rapporti epistolari con Rosolmo Pilo e altri capi locali, doveva essere personaggio assai in vista della sua città, tanto da poter rivolgere un appello ai suoi concittadini non appena ripose piede in Palermo"
     ],
@@ -1462,6 +1528,7 @@
   },
   "AMBIANCZHI, CALLIMACO": {
     "id": "ambianczhi-callimaco",
+    "gender": "m",
     "descriptions": [
       "(1811-1860), ufficiale 1a Leg. It. Combatté nel 1848 in Lombardia e nel 1849 a Roma, ove fu a capo dei Finanzieri Mobilizzati. Caduta la Repubblica, sebbene ferito, segui Garibaldi fino a S. Marino"
     ],
@@ -1476,6 +1543,7 @@
   },
   "AMER, CLOTILDE": {
     "id": "amer-clotilde",
+    "gender": "f",
     "descriptions": [
       "moglie del tenente Pietro, vivandiera al seguito della spedizione a Salto"
     ],
@@ -1491,6 +1559,7 @@
   },
   "AMER, PIETRO": {
     "id": "amer-pietro",
+    "gender": "m",
     "descriptions": [
       "tenente della L.I.M."
     ],
@@ -1507,6 +1576,7 @@
   },
   "AMERO, LORENZO": {
     "id": "amero-lorenzo",
+    "gender": "m",
     "descriptions": [
       "ufficiale della squadriglia uruguaiana, al comando del golettino Mariana"
     ],
@@ -1522,6 +1592,7 @@
   },
   "AMICUCCI, ERMANNO": {
     "id": "amicucci-ermanno",
+    "gender": "m",
     "descriptions": [
       "ERMANNO Amicucci, Nizza e l' Italia, Milano, Mondadori, 1939."
     ],
@@ -1548,6 +1619,7 @@
   },
   "ANCONO, AMILCARE": {
     "id": "ancono-anonimo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -1560,6 +1632,7 @@
   },
   "ANDERVOLTI, LEONARDO": {
     "id": "andervolti-leonardo",
+    "gender": "m",
     "descriptions": [
       "(1805-1867), ufficiale di artiglieria, raggiunse il grado di maggiore nell'E.M. Studioso di ingegneria, applicò le sue ricerche al perfezionamento delle armi, realizzando importanti innovazioni, sperimentate anche dai volontari"
     ],
@@ -1575,6 +1648,7 @@
   },
   "ANDREIS, GIOVANNI": {
     "id": "andreis-giovanni",
+    "gender": "m",
     "descriptions": [
       "commerciante, fu tra i fornitori della Legione Romana operante in Sicilia"
     ],
@@ -1587,19 +1661,24 @@
       }
     ]
   },
-  "ANDREOTTI LORIA": {
+  "ANDREOTTI LORIA, DAVIDE": {
     "id": "andreotti-anonimo",
-    "descriptions": [
-      "DAVIDE",
-      "FEDERICO"
-    ],
+    "gender": "m",
+    "descriptions": [],
     "occurrences": [
       {
         "volume": 12,
         "pages": [
           126
         ]
-      },
+      }
+    ]
+  },
+  "ANDREOTTI LORIA, FEDERICO": {
+    "id": "andreotti-anonimo",
+    "gender": "m",
+    "descriptions": [],
+    "occurrences": [
       {
         "volume": 12,
         "pages": [
@@ -1610,6 +1689,7 @@
   },
   "ANDREU, JACINT": {
     "id": "andreu-jacint",
+    "gender": "m",
     "descriptions": [
       "emigrato spagnolo di Gualeguay, Ospite e protettore di Garibaldi"
     ],
@@ -1624,6 +1704,7 @@
   },
   "ANDREUZZI, ANTONIO": {
     "id": "andreuzzi-antonio",
+    "gender": "m",
     "descriptions": [
       "(1804-1874), medico, mazziniano sin dalla giovinezza, aveva combattuto nel 1848 sul Tagliamento e l'anno seguente in Cadore. Cospiratore tenace, prese parte come volontario alla guerra del 1859; nel 1864 organizzò e diresse la sollevazione delle bande armate in Friuli, fallita la quale fuggi travestito da prete",
       "(1804-1874), dopo aver guidato le bande insurrezionali friulane nel 1864, si era rifugiato a Bologna e poi a Comacchio, dove aveva esercitato la professione di medico condotto (vedi anche il voi. IX)",
@@ -1660,6 +1741,7 @@
   },
   "ANDREUZZI, SILVIO": {
     "id": "andreuzzi-silvio",
+    "gender": "m",
     "descriptions": [
       "(1842-1912), studente in medicina, figlio di Antonio, nel 1859 aveva combattuto con i bersaglieri. Nel 1860 entrò nell'Esercito Meridionale e due anni dopo era ad Aspromonte. Tra i protagonisti del moto friulano del 1864, rimase ferito durante uno scontro con gli Austriaci. Represso il tentativo, si recò a Caprera per riferire a Garibaldi",
       "(1842-1912), partecipò alla campagna dell'Agro romano e fu fatto prigioniero a Mentana"
@@ -1682,6 +1764,7 @@
   },
   "ANDRUZZI, EUGENIO": {
     "id": "andruzzi-eugenio",
+    "gender": "m",
     "descriptions": [
       "maggiore, comandante dei distaccamenti volanti nella campagna dell'Agro romano"
     ],
@@ -1696,6 +1779,7 @@
   },
   "ANEMOS, JULIOS": {
     "id": "anemos-julios",
+    "gender": "m",
     "descriptions": [
       "generale greco"
     ],
@@ -1710,6 +1794,7 @@
   },
   "ANFOSSI, AUGUSTO": {
     "id": "anfossi-augusto",
+    "gender": "m",
     "descriptions": [
       "(Nizza Marittima 1812-Milano 1848) già colonnello nell'esercito egiziano, fu ucciso durante le Cinque Giornate, fratello di Francesco"
     ],
@@ -1724,6 +1809,7 @@
   },
   "ANFOSSI, CHIARINA": {
     "id": "anfossi-donna",
+    "gender": "m",
     "descriptions": [
       " donna ligure che ebbe un suo parente tal Alessandro del quale non si specifica il cognome, tra i caduti garibaldini nella campagna del 1860"
     ],
@@ -1738,6 +1824,7 @@
   },
   "ANFOSSI, FRANCESCO": {
     "id": "anfossi-francesco",
+    "gender": "m",
     "descriptions": [
       "tentò inutilmente di militare nei C.d.A. (vedi vol. II)",
       "(Nizza 1819-ivi 1870) organizzatore nel 1848 dei volontari della morte, comandante della V compagnia dei Mille, fu congedato per indegnità dopo lo sbarco in Sicilia per essere fuggito a Calatafimi"
@@ -1759,6 +1846,7 @@
   },
   "ANGELICO DA BIVONA": {
     "id": "angelico-anonimo",
+    "gender": "m",
     "descriptions": [
       "dei frati minori riformati"
     ],
@@ -1773,6 +1861,7 @@
   },
   "ANGELINA": {
     "id": "angelina-anonimo",
+    "gender": "f",
     "descriptions": [
       "donna amata da Garibaldi (1834)",
       "domestica della Schwartz"
@@ -1797,6 +1886,7 @@
   },
   "ANGELUCCI, ARNALDO": {
     "id": "angelucci-arnaldo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -1810,6 +1900,7 @@
   },
   "ANGUISSOLA, AMILCARE": {
     "id": "anguissola-amilcare",
+    "gender": "m",
     "descriptions": [
       "Comandande del Veloce, vapore da guerra della marina delle Due Sicihe, disertò per passare ai piemontesi"
     ],
@@ -1827,6 +1918,7 @@
   },
   "ANNIBALE": {
     "id": "annibale-anonimo",
+    "gender": "m",
     "descriptions": [
       "generale cartaginese del III secolo a. C."
     ],
@@ -1841,6 +1933,7 @@
   },
   "ANNIGONI, ANTONIO": {
     "id": "annigoni-antonio",
+    "gender": "m",
     "descriptions": [
       "ufficiale garibaldino morto durante la campagna dell'Agro romano"
     ],
@@ -1853,11 +1946,10 @@
       }
     ]
   },
-  "ANOTNUCCI": {
+  "ANOTNUCCI, GIOVANNI": {
     "id": "anotnucci-anonimo",
-    "descriptions": [
-      "GIOVANNI"
-    ],
+    "gender": "m",
+    "descriptions": [],
     "occurrences": [
       {
         "volume": 11,
@@ -1874,6 +1966,7 @@
   },
   "ANSALDO, ANTONIO": {
     "id": "ansaldo-antonio",
+    "gender": "m",
     "descriptions": [
       "nato a Camogli nel 1829, ufficiale dei C.d.A., nominato tenente di vascello il 28 settembre"
     ],
@@ -1888,6 +1981,7 @@
   },
   "ANSALDO, GIUSEPPE": {
     "id": "ansaldo-giuseppe",
+    "gender": "m",
     "descriptions": [
       "comproprietario dello stabilimento idroterapico di Acqui"
     ],
@@ -1902,6 +1996,7 @@
   },
   "ANSELMI, PIETRO": {
     "id": "anselmi-pietro",
+    "gender": "m",
     "descriptions": [
       "tenente, addetto alla sezione di artiglieria dei volontari nella campagna dell'Agro romano"
     ],
@@ -1916,6 +2011,7 @@
   },
   "ANTINORI, ORAZIO": {
     "id": "antinori-orazio",
+    "gender": "m",
     "descriptions": [
       "(Perugia 1811-Scioa 1882) marchese, possidente, combattè coi volontari romani nel Veneto nel 1848, ma al suo ritorno in patria fu espulso dal governo pontificio. Iniziò allora un'attività di viaggiatore ed esploratore, in particolare in Africa, favorendo la penetrazione degli interessi italiani nello Scioa. Lasciò molti scritti e relazioni delle sue esplorazioni",
       "(1811-1882), marchese perugino, dopo l'Unità sarà esponente di punta della Massoneria. Volontario a Vicenza nel 1848, aveva poi preso parte alla difesa della Repubblica romana; esule in Grecia ed in Asia minore, si era dato agli studi ed era stato tra i fondatori della Società Geografica Italiana. Nella maturità si dedicò alle esplorazioni e organizzò alcune spedizioni di ricerca in Africa. Morì a Let Marefià, nello Scioa (vedi anche vol. VII)"
@@ -1938,6 +2034,7 @@
   },
   "ANTOGNINI, MARIA": {
     "id": "antognini-maria",
+    "gender": "m",
     "descriptions": [
       "suocera di Francesco Montanari"
     ],
@@ -1952,6 +2049,7 @@
   },
   "ANTONA TRAVERSI, GIOVANNI": {
     "id": "antona-giovanni",
+    "gender": "m",
     "descriptions": [
       "avvocato, deputato"
     ],
@@ -1966,6 +2064,7 @@
   },
   "ANTONA TRAVERSI, TOMMASO": {
     "id": "antona-tommaso",
+    "gender": "m",
     "descriptions": [
       "(1822-1900), fu avvocato a Milano e nel 1862 mandò ai danneggiati dal terremoto di Torre del Greco 800 ducati, corrispondenti alla somma offerta da Francesco II e da quel comune rifiutata. Deputato dal 1867, sedette sempre tra i parlamentari della sinistra"
     ],
@@ -1981,6 +2080,7 @@
   },
   "ANTONELLI, GIACOMO": {
     "id": "antonelli-giacomo",
+    "gender": "m",
     "descriptions": [
       "(1806-1876), cardinale, dal 1850 fino alla morte resse la Segreteria di Stato dello Stato pontificio. Considerato dal movimento liberale italiano il più accanito ed interessato sostenitore del potere temporale, sin dalla costituzione del Regno d'Italia si oppose ad ogni ipotesi di soluzione concordata della Questione Romana"
     ],
@@ -1995,6 +2095,7 @@
   },
   "ANTONGINA, ALESSANDRO o ANTONGINI": {
     "id": "antongina-alessandro",
+    "gender": "m",
     "descriptions": [
       "(Milano 1842-ivi 1870) negoziante, addetto alla commisseria dei C.d.A.",
       "(Milano 1824-ivi 1870) col fratello Carlo fu esponente di rillevo del movimento democratico milanese e tra i promotori dei locali Carabinieri. Era stato dei Mille, assicurando, con le risorse della famiglia, un cospicuo finanziamento alla spedizione"
@@ -2016,6 +2117,7 @@
   },
   "ANTONIETTI, ANTONIO": {
     "id": "antonietti-antonio",
+    "gender": "m",
     "descriptions": [
       "disertore nel giugno 1844, riprese il suo posto nella L.I.M."
     ],
@@ -2030,6 +2132,7 @@
   },
   "ANTONINI": {
     "id": "antonini-fratelli",
+    "gender": "m",
     "descriptions": [
       "Fratelli GIACOMO, PAOLO, STEFANO, titolari della Ditta commerciale intitolata a loro nome a Montevideo",
       "famiglia di commercianti di Montevideo, trasferitasi poi a Genova."
@@ -2055,6 +2158,7 @@
   },
   "ANTONINI, EMANUELE": {
     "id": "antonini-emanuele",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2068,6 +2172,7 @@
   },
   "ANTONINI, FRANCESCO": {
     "id": "antonini-francesco",
+    "gender": "m",
     "descriptions": [
       "schiavo di colore, aveva assunto il cognome dei fratelli Antonmi al cui servizio trovavasi"
     ],
@@ -2082,6 +2187,7 @@
   },
   "ANTONINI, GIACOMO (MATTEO)": {
     "id": "antonini-giacomo",
+    "gender": "m",
     "descriptions": [
       "è Il più autorevole uomo d'affari della famiglia",
       "colonnello della Repubblica di Montevideo quando Garibaldi aveva combattuto a favore di quella, poi console dello stessa a Genova"
@@ -2110,6 +2216,7 @@
   },
   "ANTONINI, GIOVANNI": {
     "id": "antonini-giovanni",
+    "gender": "m",
     "descriptions": [
       "dei Mille fu ferito a Milazzo, ma tra i volontari di Quarto si ricorda anche un Marco Antonim"
     ],
@@ -2125,6 +2232,7 @@
   },
   "ANTONINI, JOSÉ MATEO": {
     "id": "antonini-josé",
+    "gender": "m",
     "descriptions": [
       "per quanto fosse di origine italiana, è nominato il 12 dicembre 1845 Console dell'Uruguay a Savona e successivamente a Genova. Con decreto del 22 marzo 1849 è promosso a Console generale in detta città"
     ],
@@ -2142,6 +2250,7 @@
   },
   "ANTONINI, PAOLO": {
     "id": "antonini-paolo",
+    "gender": "m",
     "descriptions": [
       "comandante del Corpo di spedizione polacca nel tentativo insurrezionale della Savoia (1834); condannato in contumacia a 4 anni di carcere, emigrò in Sud America, dove lavorò con i fratelli"
     ],
@@ -2157,6 +2266,7 @@
   },
   "ANTONINI, STEFANO": {
     "id": "antonini-stefano",
+    "gender": "m",
     "descriptions": [
       "apparteneva alla potente famiglia di commercianti"
     ],
@@ -2174,6 +2284,7 @@
   },
   "ANTONIOLI, FEDERICO": {
     "id": "antonioli-federico",
+    "gender": "m",
     "descriptions": [
       "(Bergamo 1839-Calatafìmi 1860) uno dei Mille"
     ],
@@ -2188,6 +2299,7 @@
   },
   "ANTONUCCI, GIOVANNI": {
     "id": "antonucci-giovanni",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2237,6 +2349,7 @@
   },
   "ANZANI, FRANCESCO": {
     "id": "anzani-francesco",
+    "gender": "m",
     "descriptions": [
       "vice comandante, con il grado di ten. col., della L.I.M, segui Garibaldi nella spedizione del Rio Uruguay ed in Italia, morendo subito dopo il suo ritorno in Patria",
       "(1809-1848), (vedi voll. I e II)"
@@ -2273,6 +2386,7 @@
   },
   "APOLLONI, APOLLONIO": {
     "id": "apolloni-apollonio",
+    "gender": "m",
     "descriptions": [
       "(1831-1904), medico, capo del partito d'azione di Massa Marittima. Dopo Aspromonte, fu espulso dalla sua città e inviato al confino sotto l'accusa di aver inoltrato armi a Garibaldi"
     ],
@@ -2287,6 +2401,7 @@
   },
   "APONTE, LUIGI": {
     "id": "aponte-luigi",
+    "gender": "m",
     "descriptions": [
       "napoletano, scrittore di giurisprudenza, scrisse contro la pena di morte e sulle leggi di soppressione delle corporazioni rehgiose. In questo periodo fondò e diresse Il Progresso"
     ],
@@ -2301,6 +2416,7 @@
   },
   "APORTI, ETTORE": {
     "id": "aporti-ettore",
+    "gender": "m",
     "descriptions": [
       "(1814-1890), fratello del pedagogista Ferrante, capitano dei C.d.A., ferito a Castenedolo, gli fu amputata una gamba"
     ],
@@ -2316,6 +2432,7 @@
   },
   "APPIA, GEORGE": {
     "id": "appia-george",
+    "gender": "m",
     "descriptions": [
       "medico svizzero, membro del Comitato internazionale per il soccorso ai feriti"
     ],
@@ -2330,6 +2447,7 @@
   },
   "APPIA, LOUIS": {
     "id": "appia-louis",
+    "gender": "m",
     "descriptions": [
       "anche lui, come il fratello, fa parte del Comitato internazionale per il soccorso ai feriti"
     ],
@@ -2344,6 +2462,7 @@
   },
   "ARACIERI": {
     "id": "aracieri-anonimo",
+    "gender": "m",
     "descriptions": [
       "GIOVANNI"
     ],
@@ -2358,6 +2477,7 @@
   },
   "ARAGO, ÉTIENNE-VINCENT": {
     "id": "arago-étienne-vincent",
+    "gender": "m",
     "descriptions": [
       "(1802-1892), letterato e autore drammatico, ma noto soprattutto per la sua indefessa azione politica, dalla lotta contro la monarchia orlenista a quella contro il secondo Impero. di tendenza repubblicana e organizzatore del movimento operaio era già dal 1860 in relazione con Garibaldi, al quale aveva presentato Paul de Flotte",
       "(1802-1892), letterato e uomo politico francese di tendenze repubblicane"
@@ -2379,6 +2499,7 @@
   },
   "ARALDI ERIZZO (TRECCHI), PIETRO": {
     "id": "araldi-pietro",
+    "gender": "m",
     "descriptions": [
       "(Cremona 1821-ivi 1881) esule a Torino, tornò nel 1859 a Cremona, ove fu nominato Podestà e poi Sindaco",
       "sindaco di Cremona, nominato Senatore il 29 febbraio 1860 (cfr. vol. IV)",
@@ -2423,6 +2544,7 @@
   },
   "ARALDI TRECCHI, TERESA": {
     "id": "araldi-teresa",
+    "gender": "f",
     "descriptions": [
       "moglie del Marchese Araldi Erizzo e sorella del capitano Trecchi",
       "fu particolarmente attiva nell'organizzazione del Comitato Filantropico Femminile promosso da Garibaldi (vedi anche vol. IV)",
@@ -2485,6 +2607,7 @@
   },
   "ARBOIT, ANGELO": {
     "id": "arboit-angelo",
+    "gender": "m",
     "descriptions": [
       "emigrato veneto, era professore e pubblicista; nel 1864 si interessò alla sorte di Maddalena Cornello di Montalbano. Secondo una scheda di polizia (citata da PIETRO D'ANGIOLINI, Ministero dell'Interno. Biografie 1861-1869, Roma, Rassegna degli Archivi di Stato, 1964, ad nomen), nel 1863 aveva 35 anni ed era un ex ufficiale garibaldino",
       "professore e pubblicista, ex ufficiale garibaldino"
@@ -2508,6 +2631,7 @@
   },
   "ARBUÉS, PEDRO": {
     "id": "arbués-pedro",
+    "gender": "m",
     "descriptions": [
       "santo, inquisitore di Aragona del XV secolo"
     ],
@@ -2523,6 +2647,7 @@
   },
   "ARCIERI, GIOVANNI": {
     "id": "arcieri-giovanni",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2536,6 +2661,7 @@
   },
   "ARCUNO, IRMA": {
     "id": "arcuno-irma",
+    "gender": "f",
     "descriptions": [],
     "occurrences": [
       {
@@ -2548,6 +2674,7 @@
   },
   "ARDUINO, NICOLA": {
     "id": "arduino-nicola",
+    "gender": "m",
     "descriptions": [
       "ligure, membro della Giovine Italia, partecipò alla spedizione di Savoia e, poi, combattè valorosamente nei Cacciatori di Oporto",
       "(1807-1894), comandante del III rgt. C.d.A., poi colonnello nell'esercito della Lega"
@@ -2574,6 +2701,7 @@
   },
   "ARFÉ, GAETANO": {
     "id": "arfé-gaetano",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2586,6 +2714,7 @@
   },
   "ARGYLL, duchessa di": {
     "id": "argyll-duchessa",
+    "gender": "f",
     "descriptions": [
       "sorella della duchessa di Sutherland"
     ],
@@ -2600,6 +2729,7 @@
   },
   "ARIAS, JOSÉ J.": {
     "id": "arias-josé",
+    "gender": "m",
     "descriptions": [
       "commissario nella squadriglia navale uruguaiana"
     ],
@@ -2615,6 +2745,7 @@
   },
   "ARLOTTA": {
     "id": "arlotta-napoletano",
+    "gender": "m",
     "descriptions": [
       "napoletano, organizza una sottoscrizione per i Veneti"
     ],
@@ -2629,6 +2760,7 @@
   },
   "ARLOTTI, PIETRO": {
     "id": "arlotti-pietro",
+    "gender": "m",
     "descriptions": [
       "democratico rimmese"
     ],
@@ -2641,11 +2773,11 @@
       }
     ]
   },
-  "ARMOSINO": {
+  "ARMOSINO, f.": {
     "id": "armosino-anonimo",
+    "gender": "m",
     "descriptions": [
-      "fratello di Francesca",
-      "padre di Francesca"
+      "fratello di Francesca"
     ],
     "occurrences": [
       {
@@ -2656,7 +2788,16 @@
           201,
           241
         ]
-      },
+      }
+    ]
+  },
+  "ARMOSINO": {
+    "id": "armosino-anonimo",
+    "gender": "m",
+    "descriptions": [
+      "padre di Francesca"
+    ],
+    "occurrences": [
       {
         "volume": 14,
         "pages": [
@@ -2673,6 +2814,7 @@
   },
   "ARMOSINO, FELICINA": {
     "id": "armosino-felicina",
+    "gender": "f",
     "descriptions": [
       "figlia di Francesca"
     ],
@@ -2690,6 +2832,7 @@
   },
   "ARMOSINO, FRANCESCA": {
     "id": "armosino-francesca",
+    "gender": "f",
     "descriptions": [
       "(1828-1923), nutrice dei figli di Stefano Canzio e Teresa Garibaldi, diede tre figli, Clelia, Rosita e Manlio, a Giuseppe Garibaldi che la sposò nel 1880",
       "diede tre figli, Clelia, Rosita e Manlio, a Giuseppe Garibaldi che la sposò nel 1880",
@@ -2741,6 +2884,7 @@
   },
   "ARMSTRONG": {
     "id": "armstrong-anonimo",
+    "gender": "m",
     "descriptions": [
       "tipo di cannone inglese"
     ],
@@ -2755,6 +2899,7 @@
   },
   "ARNABOLDI, GIUSEPPE": {
     "id": "arnaboldi-giuseppe",
+    "gender": "m",
     "descriptions": [
       "comasco, da tempo residente in Giamaica dove era salito in fortuna e considerazione. Nel 1860 aveva organizzato una sottoscrizione in favore di Garibaldi e nel 1861 fu latore dell'omaggio delle popolazioni giamaicane all'eroe dei due mondi"
     ],
@@ -2769,6 +2914,7 @@
   },
   "ARNALDO DA BRESCIA": {
     "id": "arnaldo-predicatore",
+    "gender": "m",
     "descriptions": [
       "(?-Roma 1154), riformatore religioso e fustigatore del temporalismo della chiesa di Roma, mori sul rogo. Fu esaltato dalla cultura laica risorgimentale quale martire della libertà e vittima del clericalismo",
       "(!-1154), predicatore vigoroso per essersi battuto contro la corruzione dilagante del clero fu catturato e consegnato da Federico Barbarossa alla Chiesa; impiccato, il suo corpo fu bruciato e gettato nel Tevere. Per tutto l'Ottocento simboleggiò la lotta contro l'oscurantismo clericale e l'assolutismo del potere papale",
@@ -2805,6 +2951,7 @@
   },
   "ARNAUD": {
     "id": "arnaud-anonimo",
+    "gender": "m",
     "descriptions": [
       "corrispondente di Augusto Garibaldi"
     ],
@@ -2819,6 +2966,7 @@
   },
   "ARNHOLD": {
     "id": "arnhold-generale",
+    "gender": "m",
     "descriptions": [
       "generale russo operante in Polonia, in collegamento con il locale Comitato rivoluzionario, e perciò fucilato sul finire del 1862"
     ],
@@ -2831,10 +2979,11 @@
       }
     ]
   },
-  "ARNOLD, EDWIN (1832-1904)": {
+  "ARNOLD, EDWIN": {
     "id": "arnold-edwin",
+    "gender": "m",
     "descriptions": [
-      "giornalista e sanscritista inglese"
+      "(1832-1904) giornalista e sanscritista inglese"
     ],
     "occurrences": [
       {
@@ -2847,6 +2996,7 @@
   },
   "ARNOLD, SIR ARTHUR": {
     "id": "arnold-sir",
+    "gender": "m",
     "descriptions": [
       "(1833-1902) uomo politico e giornalista inglese, editore dell'Echo"
     ],
@@ -2861,6 +3011,7 @@
   },
   "ARNÒ, CARLO": {
     "id": "arnò-carlo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2875,6 +3026,7 @@
   },
   "ARRIGHI, GINO": {
     "id": "arrighi-gino",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2893,6 +3045,7 @@
   },
   "ARRIGHI, O.": {
     "id": "arrighi-o.",
+    "gender": "m",
     "descriptions": [
       "esponente della Società Operaia di Viareggio"
     ],
@@ -2907,6 +3060,7 @@
   },
   "ARRIGONI, FRANCESCO": {
     "id": "arrigoni-francesco",
+    "gender": "m",
     "descriptions": [
       "giovane militante del movimento democratico, a Milano aveva firmato la protesta del 12 maggio 1848 contro la fusione con il Piemonte; nel 1860 aveva prestato la sua opera di med.Ico sul vapore Washington"
     ],
@@ -2921,6 +3075,7 @@
   },
   "ARRIGONI, GIUSEPPE": {
     "id": "arrigoni-giuseppe",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2933,6 +3088,7 @@
   },
   "ARRIVABENE, CARLO": {
     "id": "arrivabene-carlo",
+    "gender": "m",
     "descriptions": [
       "nel 1860 aveva raggiunto Garibaldi in Sicilia come corrispondente del giornale inglese Daily News. Nel 1861 aveva pubblicato un volume in inglese: L'Italia sotto Vittono Emanuele II",
       "(1818-1874), pubblicista e deputato, eletto a soresina per la IX legislatura (vedi anche il vol. VII)"
@@ -2961,6 +3117,7 @@
   },
   "ARRIVABENE, LEORNARDO": {
     "id": "arrivabene-leonardo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -2985,6 +3142,7 @@
   },
   "ARRÚCHEA, ALFONSO": {
     "id": "arrúchea-alfonso",
+    "gender": "m",
     "descriptions": [
       "capitano uruguaiano comandante di truppe da sbarco nella squadriglia navale"
     ],
@@ -2999,6 +3157,7 @@
   },
   "ARTIGAS, SANTIAGO": {
     "id": "artigas-santiago",
+    "gender": "m",
     "descriptions": [
       "comandante uruguaiano, incaricato ad interim dell'ammimstrazione di Salto (1846)"
     ],
@@ -3014,6 +3173,7 @@
   },
   "ARTOM, ERNESTO": {
     "id": "artom-ernesto",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -3029,6 +3189,7 @@
   },
   "ARTUSI BRONZATI, LUIGIA": {
     "id": "artusi-luigia",
+    "gender": "f",
     "descriptions": [
       "di Forlimpopoli, amica di Garibaldi"
     ],
@@ -3043,6 +3204,7 @@
   },
   "ARZANO, ARISTIDE": {
     "id": "arzano-aristide",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -3058,6 +3220,7 @@
   },
   "ASBURGO, ALBERTO D'": {
     "id": "asburgo-alberto",
+    "gender": "m",
     "descriptions": [
       "arciduca d'Austria, (1817-1895), comandante supremo dell'Esercito austriaco, vincitore di Custoza"
     ],
@@ -3072,6 +3235,7 @@
   },
   "ASCASUBI": {
     "id": "ascasubi-anonimo",
+    "gender": "m",
     "descriptions": [
       "colonnello"
     ],
@@ -3086,6 +3250,7 @@
   },
   "ASHURST, WILLIAM H.": {
     "id": "ashurst-william",
+    "gender": "m",
     "descriptions": [
       "fu tra i maggiori sostenitori inglesi dell'impresa dei Mille, successivamente divenne tesoriere generale del Garibaldi Italia Unity Committee (cfr. vol. VI)",
       "membro di una famiglia benemerita della causa italiana fu tra i maggiori cooperatori inglesi della spedizione dei Mille e poi tesoriere generale del Garibaldi Italian Unity Committee sorto nell'aprile 1861, e in questa veste continò ad avere rapporti con l'eroe",
@@ -3117,6 +3282,7 @@
   },
   "ASLEY, WILLIAM": {
     "id": "asley-william",
+    "gender": "m",
     "descriptions": [
       "inglese, esponente del movimento di riforma religiosa Alleanza Evangelica"
     ],
@@ -3131,6 +3297,7 @@
   },
   "ASPESI, NATALIA": {
     "id": "aspesi-natalia",
+    "gender": "f",
     "descriptions": [],
     "occurrences": [
       {
@@ -3149,6 +3316,7 @@
   },
   "ASPRONI, GIORGIO": {
     "id": "asproni-giorgio",
+    "gender": "m",
     "descriptions": [
       "(1807-1876), uomo politico democratico sardo",
       "(Bitti 1809-Roma 1876) dopo la campagna del 1860 tenne insieme al Castiglia, la cassa del partito garibaldino. Deputato dal 1848, non eletto per l'VIII legislatura, partecipò ai lavori dell'assemblea fondatrice dell'Associazrone Emancipatrice, chiamato da Garibaldi a far parte dell'ufficio di presidenza della stessa. Sempre nel 1862 tentò di dar vita, senza successo, ad una Lega insulare per il progresso della Sicilia e della Sardegna, preparando per quest'ultima, unitamente al Sanna, un piano di colonizzazione interna",
@@ -3205,6 +3373,7 @@
   },
   "ASSELTA, DOMENICO": {
     "id": "asselta-domenico",
+    "gender": "m",
     "descriptions": [
       "(Laurenzana 27 luglio 1817 - ivi, 8 maggio 1873). era stato carbonaro, organizzatore di una legione di volontari nel 1848 e ancora nel 1860 promotore nella sua provincia della G.N., con la quale aveva combattuto contro i Borbonici. Nominato colonnello della bgt. Lucana, fu poi attivo nella lotta contro il brigantaggio. Deputato di Potenza per la IX e X legislatura, fu soprattutto un amministratore locale. Nel 1863 è vice presidente del consiglio provinciale di Potenza"
     ],
@@ -3219,6 +3388,7 @@
   },
   "ASSINI, LUDMILLA": {
     "id": "assini-ludmila",
+    "gender": "f",
     "descriptions": [],
     "occurrences": [
       {
@@ -3231,6 +3401,7 @@
   },
   "ASTEGIANO, GIOVANNI": {
     "id": "astegiano-giovanni",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -3250,6 +3421,7 @@
   },
   "ASTENGO, GIOVANNI": {
     "id": "astengo-giovanni",
+    "gender": "m",
     "descriptions": [
       "di tendenze mazziniane attivo nel movimento operaio genovese, nel 1860 raccolse fondi e altri mezzi per sostenere la campagna nell'Italia meridionale. Presidente del Consolato dei rappresentanti delle Associazioni operaie genovesi, nel febbraio del 1864 fu a Caprera in relazione all'organizzazione del viaggio londinese del Generale. Negli anni successivi aderì alla Massoneria e fu tra i più vivaci promotori del movimento pacifista"
     ],
@@ -3264,6 +3436,7 @@
   },
   "ASTORI, FELICE": {
     "id": "astori-felice",
+    "gender": "m",
     "descriptions": [
       "(S. Pellegrino 1827-Bergamo 1893) uno dei Mille, sottotenente ferito a Calatafìmi, medaglia d'argento"
     ],
@@ -3278,6 +3451,7 @@
   },
   "ASTRUE": {
     "id": "astrue-anonimo",
+    "gender": "m",
     "descriptions": [
       "presidente del Comitato regionale franco-italiano dell'armata dei Vosgi"
     ],
@@ -3293,6 +3467,7 @@
   },
   "ASTÍA, ANDRÉ": {
     "id": "astía-andré",
+    "gender": "m",
     "descriptions": [
       "sottotenente di marina nella squadriglia navale uruguaiana"
     ],
@@ -3307,6 +3482,7 @@
   },
   "AUBIN, GIUSEPPE": {
     "id": "aubin-giuseppe",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -3319,6 +3495,7 @@
   },
   "AUDINOT, RODOLFO": {
     "id": "audinot-rodolfo",
+    "gender": "m",
     "descriptions": [
       "(Bologna 1814-ivi 1874) esule a Genova fino al 1859, vice-presidente dell'assemblea costituente delle Romagne"
     ],
@@ -3333,6 +3510,7 @@
   },
   "AUGIER, PAOLO": {
     "id": "augier-paolo",
+    "gender": "m",
     "descriptions": [
       "capitano marittimo"
     ],
@@ -3350,6 +3528,7 @@
   },
   "AURELY": {
     "id": "aurely-anonimo",
+    "gender": "m",
     "descriptions": [
       "promotore di un'umone fra le società democratiche italiane"
     ],
@@ -3364,6 +3543,7 @@
   },
   "AVANZINI": {
     "id": "avanzini-anonimo",
+    "gender": "m",
     "descriptions": [
       "capitano di marina"
     ],
@@ -3378,6 +3558,7 @@
   },
   "AVENTI ROVERELLA, FRANCESCO": {
     "id": "aventi-francesco",
+    "gender": "m",
     "descriptions": [
       "conte, nel 1848 addetto d'ordinanza nello S.M. del generale Durando si impadronì del forte di Comacchio. Capo del comitato segreto di Ferrara e membro della cominissione provvisoria di governo nel 1859.",
       "conte, agronomo"
@@ -3399,6 +3580,7 @@
   },
   "AVEZZANA MORROGH, FANNY": {
     "id": "avezzana-fanny-2",
+    "gender": "f",
     "descriptions": [
       "moglie di Giuseppe Avezzana"
     ],
@@ -3413,6 +3595,7 @@
   },
   "AVEZZANA, FANNY": {
     "id": "avezzana-fanny",
+    "gender": "f",
     "descriptions": [
       "figlia del generale e di Fanny Morrogh, muore nel 1865 all'età di dieci anni"
     ],
@@ -3427,6 +3610,7 @@
   },
   "AVEZZANA, GIUSEPPE": {
     "id": "avezzana-giuseppe",
+    "gender": "m",
     "descriptions": [
       "(vedi vol. II)",
       "(Chieri 1797-Roma 1879) già ministro della guerra e comandante supremo dell'esercito della Repubblica Romana, poi esule in Inghilterra ed a New York, ritornò in Italia dopo l'entrata di Garibaldi in Napoli, in tempo per partecipare alla battaglia del Volturno ed all'assedio di Capua. Fu successivamente deputato e prese parte alla guerra del 1866 (cfr. voll. II, III, VI)",
@@ -3517,6 +3701,7 @@
   },
   "AVEZZANA, VITTORINA": {
     "id": "avezzana-vittorina",
+    "gender": "f",
     "descriptions": [
       "figlia di Giuseppe"
     ],
@@ -3531,6 +3716,7 @@
   },
   "AYALA, MARIANO D'": {
     "id": "ayala-mariano",
+    "gender": "m",
     "descriptions": [
       "(1808-1877), messinese, frequentò l'Accademia Militare di Napoli e quindi entrò come alfiere nell'esercito borbonico, specializzandosi presto nell'approfondimento di problemi tecnici e storici. Vicino alla ufficialità murattiana, insegnò alla Nunziatella e fu autore di molte opere storiche che però lo resero sospetto ai superiori, tanto che nel 1843 dovette dimettersi e ritirarsi a vita privata. Perseguitato per il suo liberalismo, dopo il l 5 maggio 1848 si rifugiò in Toscana e di qui, nel 1852, a Torino. Sempre attivo nel rievocare con toni forse troppo apologetici le memorie militari del Sud, abbracciò presto la linea cavouriana e si convertì all'unitarismo entrando nella Società Nazionale. Tornato a Napoli nel 1860 in seguito all'amnistia di Francesco II, Preparò il terreno all'arrivo di Garibaldi e dopo l'annessione si schierò con la Sinistra. Deputato di Avezzano nel 1861, fautore del governo Rattazzi, nel 1864 votò a favore del trasferimento della Capitale. Nel 1865 fu eletto nel collegio di Napoli V e prese posizione a favore del ritorno di Mazzini in Italia e del convalidamento della sua elezione"
     ],
@@ -3545,6 +3731,7 @@
   },
   "AZEGLIO, MASSIMO TAPARELLI D'": {
     "id": "azeglio-massimo",
+    "gender": "m",
     "descriptions": [
       "(1798-1866) presidente del Consiglio sardo, senatore dal 1853",
       "(Torino 1798-ivi 1866) governatore di Milano si dimise, non approvando la politica di Cavour, specialmente nel mezzogiorno, da lui giudicata poco leale. disapprovò l'annessione del mezzogiorno e la debolezza verso i rivoluzionari, auspicando una unione personale dei due Stati ed un governo basato su una forte tradizione monarchica"
@@ -3566,6 +3753,7 @@
   },
   "AZEGLIO, VITTORIO EMANUELE TAPARELLI D'": {
     "id": "azeglio-vittorio",
+    "gender": "m",
     "descriptions": [
       "diplomatico"
     ],
@@ -3580,6 +3768,7 @@
   },
   "AZIMONTI, PIETRO": {
     "id": "azimonti-pietro",
+    "gender": "m",
     "descriptions": [
       "simpatizzante di Garibaldi, all'inizio della Campagna gli offre un cavallo"
     ],
@@ -3595,6 +3784,7 @@
   },
   "AZZI, ADOLFO": {
     "id": "azzi-adolfo",
+    "gender": "m",
     "descriptions": [
       "(1837-1860), garibaldino nativo di Trecenta, ufficiale della IV compagnia (La Masa), caduto a Palermo nel 1860."
     ],
@@ -3609,6 +3799,7 @@
   },
   "AZZI, AGOSTINO": {
     "id": "azzi-agostino",
+    "gender": "m",
     "descriptions": [
       "padre di Adolfo"
     ],
@@ -3624,6 +3815,7 @@
   },
   "BACCELLI, ALFREDO": {
     "id": "baccelli-alfredo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -3636,6 +3828,7 @@
   },
   "BACCINI, GIUSEPPE": {
     "id": "baccini-giuseppe",
+    "gender": "m",
     "descriptions": [
       "Garibaldi e Il Risorgimento Italiano, a cura di GIUSEPPE BACCINI e GUALTIERO GUATTERI, Firenze, La Rivista Juventus Editrice, Luglio 1907."
     ],
@@ -3676,6 +3869,7 @@
   },
   "BACIARDI, LUIGI": {
     "id": "baciardi-luigi",
+    "gender": "m",
     "descriptions": [
       "esponente della democrazia livornese"
     ],
@@ -3690,6 +3884,7 @@
   },
   "BACLONE, GIAN GAVINO": {
     "id": "baclone-gian",
+    "gender": "m",
     "descriptions": [
       "sardo condannato a morte, per lui Garibaldi chiese la grazia al re"
     ],
@@ -3704,6 +3899,7 @@
   },
   "BADDI, GAETANO": {
     "id": "baddi-anonimo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -3723,6 +3919,7 @@
   },
   "BADIA, GIUSEPPE": {
     "id": "badia-giuseppe",
+    "gender": "m",
     "descriptions": [
       "palermitano, già maggiore dell'E.M., esponente di tendenze repubblicane, si orientò ben presto verso ideali socialisteggianti. Tra i fondatori del giornale Unità e Libertà, che dopo Aspromonte interpretò simili tendenze in Sicilia, fu ancora attivo nelle agitazioni politiche dell'isola, mentre le autorità non mancarono di tacciarlo di collusioni con la mafia. Partecipò alla spedizione di Aspromonte",
       "(1824-1888), repubblicano palermitano, dopo aver guidato il tentativo di rivolta antiborbonica del 1849 e dopo aver preso parte all'impresa di Aspromonte, si stacca da Mazzini in seguito all'attentato di cui resta vittima il 13 agosto 1863 Giovanni Corrao, con il quale aveva dato vita nell'isola ad un ambiguo indirizzo antiunitario e antipiemontese destinato a sfociare nelle agitazioni palermitane del 1865-1866 (vedi anche Il vol. VII)"
@@ -3744,6 +3941,7 @@
   },
   "BAEZ, BERNARDINO": {
     "id": "baez-bernardino",
+    "gender": "m",
     "descriptions": [
       "colonnello uruguaiano; rifugiatosi in Brasile, torna nel Dipartimento di Salto al comando di una Divisione e partecipa alle operaziom militari nella zona (1846), 145, 14",
       "colonnello uruguaiano (vedi vol. I)"
@@ -3781,6 +3979,7 @@
   },
   "BAFFI, AURELIO": {
     "id": "baffi-aurelio",
+    "gender": "m",
     "descriptions": [
       "(1819-1890), esule a Londra, segue da vicino il Generale nei suoi contatti con la stampa britannica (vedi anche i voli. II-III e VI-VII)"
     ],
@@ -3798,6 +3997,7 @@
   },
   "BAGAGGIA, SCIPIONE": {
     "id": "bagaggia-scipione",
+    "gender": "m",
     "descriptions": [
       "sottotenente dei C.d.A."
     ],
@@ -3812,6 +4012,7 @@
   },
   "BAGANTI, EDILIO": {
     "id": "baganti-edilio",
+    "gender": "m",
     "descriptions": [
       "spediziomere livornese"
     ],
@@ -3830,6 +4031,7 @@
   },
   "BAGHINO, GIACINTO": {
     "id": "baghino-giacinto",
+    "gender": "m",
     "descriptions": [
       "(1841-1895), comandante delle formazioni dei Carabinieri mobih volontari genovesi, poi dei Carabinieri Mobili italiani, una sua biografia politica trovasi tra le carte del Ministero dell'Interno",
       "(1841-1895), colonnello dell'armata dei Vosgi"
@@ -3856,6 +4058,7 @@
   },
   "BAGNANI FRANCESCHETTI, EMILIA": {
     "id": "bagnani-emilia",
+    "gender": "f",
     "descriptions": [
       "pisana, aveva ospitato nella sua casa i coniugi Mario, e con la White aveva curato Garibaldi allora in visita nella città toscana",
       "vedi vol. VII"
@@ -3877,6 +4080,7 @@
   },
   "BAGNASCO": {
     "id": "bagnasco-anonimo",
+    "gender": "m",
     "descriptions": [
       "moglie di Rosario"
     ],
@@ -3898,6 +4102,7 @@
   },
   "BAGNASCO, ROSARIO": {
     "id": "bagnasco-rosario",
+    "gender": "m",
     "descriptions": [
       "capitano marittimo esule a New York",
       "nato intorno al 1807, palermitano, di professione scultore, insiema al fratello fu tra i promotori dell'insurrezione del 1848. Tornati i Borboni emigrò. Fu tra i principali collaboratori palermitani di Garibaldi nella preparazione della spedizione di Aspromonte, incaricato di approntarne i mezzi e di coordinare l'azione militare delle colonne dei volontari con l'azione politica nel capoluogo siciliano. Dopo Aspromonte fu arrestato e dall'autorità accusato di collusioni mafiose, contro di che egli, e poi Garibaldi, protestarono vivacemente",
@@ -3987,6 +4192,7 @@
   },
   "BAIANTI": {
     "id": "baianti-anonimo",
+    "gender": "m",
     "descriptions": [
       "funzionano del comitato di guerra e marina"
     ],
@@ -4001,6 +4207,7 @@
   },
   "BAILLEHACHE": {
     "id": "baillehache-anonimo",
+    "gender": "m",
     "descriptions": [
       "intendente dell'armata dei Vosgi"
     ],
@@ -4016,6 +4223,7 @@
   },
   "BAIOCCHI, PIETRO": {
     "id": "baiocchi-pietro",
+    "gender": "m",
     "descriptions": [
       "(1834-1860), garibaldino abruzzese caduto nel 1860 nei combattimenti del Pianto dei Romani"
     ],
@@ -4030,6 +4238,7 @@
   },
   "BAKUNIN, MIKHAJL VASILEVIC": {
     "id": "bakunin-mikhajl",
+    "gender": "m",
     "descriptions": [
       "(1814-1876), pensatore politico russo, massimo teorico dell'anarchismo, esiliato dal 1840 visse in Germania, Svizzera e Francia dove conobbe i maggiori pensatori del suo tempo, da Marx a Proudhon, ed elaborò una forma di panslavismo rivoluzionario per liberare la Russia ed i popoli a lei soggetti dal dispotismo zarista. Nel suo programma la lotta all'assolutismo contemplava un piano di vasta rivoluzione sociale i cui pilastri teorici erano l'abolizione della proprietà privata e il salario unico. Arrestato nel 1849 per aver preso parte all'insurrezione di Dresda, fu dagli Austriaci estradato in Russia dove restò in fortezza fino al 1857 allorché fu deportato in Siberia. Protagonista di una avventurosa evasione e di una fuga che, passando per il Giappone, lo condusse a Londra nel 1861, entrò in contatto con rivoluzionari di tutta Europa ma si separò sia da Mazzini che più tardi, da Marx, quest'ultimo molto critico verso il suo panslavismo. Nel 1864 venne in Italia, convinto di trovarvi l'ambiente ideale per i suoi programmi di rivoluzione contadina; sul finire dell'anno fondò la Fratellanza internazionale che raccolse molti adepti tra i garibaldini: poco prima aveva aderito all'Internazionale con la quale, peraltro, mal si conciliava il suo anarchismo che vedeva nello Stato il massimo strumento di oppressione delle masse"
     ],
@@ -4045,6 +4254,7 @@
   },
   "BAKUNINA KWIATOWSKI, ANTONIA": {
     "id": "bakunina-antonia",
+    "gender": "f",
     "descriptions": [
       "moglie di M. Bakunin, che aveva sposato nel 1858 in Siberia, nel 1864 fu con lui prima a Caprera, poi a Firenze e a Napoli, pur non avendo nessuna inclinazione per l'attività politica"
     ],
@@ -4059,6 +4269,7 @@
   },
   "BALBIANI": {
     "id": "balbiani-anonimo",
+    "gender": "m",
     "descriptions": [
       "ANTONIO"
     ],
@@ -4090,6 +4301,7 @@
   },
   "BALDENEGRO, MARTIN": {
     "id": "baldenegro-martin",
+    "gender": "m",
     "descriptions": [
       "tenente argentino catturato dalla squadriglia uruguaiana nel corso della spedizione sul Rio Uruguay"
     ],
@@ -4104,6 +4316,7 @@
   },
   "BALDI, G.": {
     "id": "baldi-g",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -4116,6 +4329,7 @@
   },
   "BALDISSERA, LUIGI": {
     "id": "baldissera-anonimo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -4128,6 +4342,7 @@
   },
   "BALENGA, ANTONIO": {
     "id": "balenga-antonio",
+    "gender": "m",
     "descriptions": [
       "legionario italiano, ucciso il 3 gennaio 1844"
     ],
@@ -4140,8 +4355,9 @@
       }
     ]
   },
-  "BALILLA, (GIOVANNI BATTISTA PERASSO)": {
+  "BALILLA, GIOVANNI BATTISTA PERASSO": {
     "id": "balilla-giovanni",
+    "gender": "m",
     "descriptions": [
       "diede inizio alla rivolta che nel 1746 liberò Genova dagli austriaci"
     ],
@@ -4156,6 +4372,7 @@
   },
   "BALLARINO, ANGEL": {
     "id": "ballarino-angel",
+    "gender": "m",
     "descriptions": [
       "padrone della goletta uruguaiana India libre"
     ],
@@ -4170,6 +4387,7 @@
   },
   "BALOGH, DAVID": {
     "id": "balogh-david",
+    "gender": "m",
     "descriptions": [
       "ufficiale dei C.d.A."
     ],
@@ -4184,6 +4402,7 @@
   },
   "BALZANI, PIETRO": {
     "id": "balzani-pietro",
+    "gender": "m",
     "descriptions": [
       "toscano, ufficiale"
     ],
@@ -4199,6 +4418,7 @@
   },
   "BANAL, ADOLFO": {
     "id": "banal-adolfo",
+    "gender": "m",
     "descriptions": [
       "sergente di artiglieria della 2a Legione di guardie nazionali uruguaiane"
     ],
@@ -4214,6 +4434,7 @@
   },
   "BANASSO": {
     "id": "banasso-italiano",
+    "gender": "m",
     "descriptions": [
       "italiano della collettività di Montevideo, non meglio identificato"
     ],
@@ -4228,6 +4449,7 @@
   },
   "BANDI, GIUSEPPE": {
     "id": "bandi-giuseppe",
+    "gender": "m",
     "descriptions": [
       "(Gavorrano 1834-Livorno 1894) fu ferito a Calatafimi, combattè a Milazzo ed al Volturno. Entrò successivamente nell'esercito regolare abbandonandolo poi per la carriera di giornalista e scrittore. Fondò il Telegrafo ed Il Corriere Livornese e pubblicò Il famoso libro di memorie I Mille (cfr. vol. VI)",
       "(Gavorrano 1834-Livorno 1894) responsabile della Giovine Italia in Toscana, arrestato nel 1858 ma liberato dall'insurrezione dell'aprile 1859, in questo anno conobbe Garibaldi seguendolo poi nella campagna del 1860, sulla quale scrisse un famoso libro di memorie. Ferito a Calatafimi, dopo lo scioglimento dell'E.M. entrò nell'esercito regolare abbandonando dopo il 1870 la carriera delle armi per quella di giornalista e scrittore"
@@ -4249,6 +4471,7 @@
   },
   "BANDIERA, ATTILIO": {
     "id": "bandiera-attilio",
+    "gender": "m",
     "descriptions": [
       "(1810-1844), patriota"
     ],
@@ -4263,6 +4486,7 @@
   },
   "BANDIERA, EMILIO": {
     "id": "bandiera-emilio",
+    "gender": "m",
     "descriptions": [
       "(1819-1844), patriota"
     ],
@@ -4277,6 +4501,7 @@
   },
   "BANDINI": {
     "id": "bandini",
+    "gender": "m",
     "descriptions": [
       "emigrato ad Alessandria d'Egitto, promotore di una colletta tra gli esuli italiani per il finanziamento del movimento garibaldino"
     ],
@@ -4291,6 +4516,7 @@
   },
   "BANDINI, GINO": {
     "id": "bandini-gino",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -4303,6 +4529,7 @@
   },
   "BANDINI, POLICARPO": {
     "id": "bandini-policarpo",
+    "gender": "m",
     "descriptions": [
       "(1801-1874), presidente della Società ferroviaria toscana, deputato"
     ],
@@ -4317,6 +4544,7 @@
   },
   "BARABIN, ANTONIO": {
     "id": "barabin-antonio",
+    "gender": "m",
     "descriptions": [
       "presidente dell'Associazione di Mutuo Soccorso tra i conciatori, rifirntori e tintori di pelle di Genova"
     ],
@@ -4331,6 +4559,7 @@
   },
   "BARACCHINI, ANDREA": {
     "id": "baracchini-andrea",
+    "gender": "m",
     "descriptions": [
       "ligure, compi numerose azioni nella campagna del 1860 come comandante del vapore Il Benvenuto. Ma tra i Mille figura pure un Baracchmi Luigi Andrea, livornese"
     ],
@@ -4345,6 +4574,7 @@
   },
   "BARATTANI, FILIPPO": {
     "id": "barattani-filippo",
+    "gender": "m",
     "descriptions": [
       "(1825-1900), poeta e drammaturgo di Filottrano",
       "(1825-1900), poeta civile e drammaturgo di Filottrano, era anche docente di italiano nella Scuola Nautica di Ancona (vedi anche il vol. IX)"
@@ -4366,6 +4596,7 @@
   },
   "BARATTIERI LUBONIS, VITTORIO": {
     "id": "barattieri-vittorio",
+    "gender": "m",
     "descriptions": [
       "ufficiale d'ordinanza onorano di Sua Maestà, comandante in seconda della scuola militare di cavalleria"
     ],
@@ -4380,6 +4611,7 @@
   },
   "BARBA, EMANUELE": {
     "id": "barba-emanuele-2",
+    "gender": "m",
     "descriptions": [
       "di Gallipoli liberale dal 1848, imprigionato dai Borboni, alla caduta del Regno riprese la sua attiva militanza democratica, costituendo nella sua città il Comitato di Provvedimento per Roma e Venezia e per l'Anticoncilio di Napoli. Fu anche impegnato nella promozione dell'educazione popolare",
       "patriota e letterato di Gallipoli"
@@ -4401,6 +4633,7 @@
   },
   "BARBARO, ANTONIETTA": {
     "id": "barbaro-antonietta",
+    "gender": "f",
     "descriptions": [],
     "occurrences": [
       {
@@ -4425,6 +4658,7 @@
   },
   "BARBAROSSA, FEDERICO I": {
     "id": "barbarossa-federico",
+    "gender": "m",
     "descriptions": [
       "(1123-1190) imperatore"
     ],
@@ -4439,6 +4673,7 @@
   },
   "BARBERA, PIETRO": {
     "id": "barbera-pietro",
+    "gender": "m",
     "descriptions": [
       "editore e tipografo fiorentino, pubblicò le Lettere ad Antonio Pamzzi"
     ],
@@ -4453,6 +4688,7 @@
   },
   "BARBERO, GIOVANNI": {
     "id": "barbero-giovanni",
+    "gender": "m",
     "descriptions": [
       "suocero di Montaldi"
     ],
@@ -4467,6 +4703,7 @@
   },
   "BARBIANO DI BELGIOIOSO ESTE, CRISTINA TRIVULZIO": {
     "id": "barbiano-cristina",
+    "gender": "f",
     "descriptions": [
       "(1808-1871), patriota lombarda",
       "a lei Garibaldi pensò per la promozione dei Comitati Femmmili (vedi vol. III)"
@@ -4491,6 +4728,7 @@
   },
   "BARBIANO DI BELGIOIOSO, LUIGI": {
     "id": "barbiano-luigi",
+    "gender": "m",
     "descriptions": [
       "podestà di Milano dal 6 giugno all'ottobre 1859",
       "conte, ex-podestà di Milano (cfr. vol. IV)"
@@ -4515,6 +4753,7 @@
   },
   "BARBIERI, SECONDO": {
     "id": "barbieri-secondo",
+    "gender": "m",
     "descriptions": [
       "fabbricante di strumenti chirurgici"
     ],
@@ -4529,6 +4768,7 @@
   },
   "BARBINI, CARLO": {
     "id": "barbini-carlo-2",
+    "gender": "m",
     "descriptions": [
       "(Milano 1828 - ivi, 5 dicembre 1890), libraio editore milanese, esordì in quella professione nel 1860 pubblicando numerose opere di argomento patriottico e di polemica anticlericale",
       "(1828-1890), editore milanese"
@@ -4551,6 +4791,7 @@
   },
   "BARBORINI, EDOARDO": {
     "id": "barborini-edoardo",
+    "gender": "m",
     "descriptions": [
       "ingegnere di tendenze democratiche operante a Napoli; Garibaldi, cui rese spessissimo visita a Caprera e che lo avrà con sé a Mentana, lo chiamava erroneamente Barborino, 197",
       "ingegnere, partecipò alla campagna dell'Agro Romano",
@@ -4586,6 +4827,7 @@
   },
   "BARBÈS, ARMAND": {
     "id": "barbès-armand",
+    "gender": "m",
     "descriptions": [
       "(1809-1870), repubblicano francese"
     ],
@@ -4600,6 +4842,7 @@
   },
   "BARCELLARI": {
     "id": "barcellari-sottufficiale",
+    "gender": "m",
     "descriptions": [
       "sottufficiale del reggimento Novi, disertò al fine di raggiungere Garibaldi in Sicilia"
     ],
@@ -4614,6 +4857,7 @@
   },
   "BARDINI, CHIARINA": {
     "id": "bardini-chiarina",
+    "gender": "m",
     "descriptions": [
       "genovese"
     ],
@@ -4628,6 +4872,7 @@
   },
   "BARENGO, Ulderico": {
     "id": "barengo-ulderico",
+    "gender": "m",
     "descriptions": [
       "U. BARENGO, Vicende mazziniane e garibaldine nelle carte dei carabinieri reali, Milano, Edizione del Museo Storico dell'Arma, 1942"
     ],
@@ -4643,6 +4888,7 @@
   },
   "BARGONI, ANDREA": {
     "id": "bargoni-andrea",
+    "gender": "m",
     "descriptions": [
       "ragazzo della Maddalena inviato in Inghilterra presso la signora Chambers"
     ],
@@ -4662,6 +4908,7 @@
   },
   "BARGONI, ANGELO": {
     "id": "bargoni-angelo-1",
+    "gender": "m",
     "descriptions": [
       "(1829–1901), avvocato e giornalista cremonese, segretario della Commissione dell'Emigrazione Italiana",
       "(Cremona 1829 – Roma 1901) in rapporto con Bertani ed amici di Cavour, inviò aiuti alla spedizione garibaldina; segretario generale di Depretis e Mordini pro-dittatori. Dal 1861 al 1863 direttore de *Il Diritto*, poi prefetto, deputato, ministro e senatore",
@@ -4722,6 +4969,7 @@
   },
   "BARGONI, ANGELO (padre di Andrea)": {
     "id": "bargoni-angelo",
+    "gender": "m",
     "descriptions": [
       "padre di Andrea"
     ],
@@ -4737,6 +4985,7 @@
   },
   "BARGONI, ATTILIO": {
     "id": "bargoni-attilio",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -4756,6 +5005,7 @@
   },
   "BARILLI, ARNALDO": {
     "id": "barilli-arnaldo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -4768,6 +5018,7 @@
   },
   "BARKER, JOHN SALE": {
     "id": "barker-john",
+    "gender": "m",
     "descriptions": [
       "membro dell'esecutivo del Garibaldi Italian Unity Commitee"
     ],
@@ -4782,6 +5033,7 @@
   },
   "BARNI, JULES": {
     "id": "barni-jules",
+    "gender": "m",
     "descriptions": [
       "(1818-1878), filosofo e uomo politico francese, professore all'università di Ginevra"
     ],
@@ -4797,6 +5049,7 @@
   },
   "BARNI, RUGGERO": {
     "id": "barni-ruggero",
+    "gender": "m",
     "descriptions": [
       "medico senese, 151, Hi",
       "medico senese"
@@ -4826,6 +5079,7 @@
   },
   "BARONE": {
     "id": "barone-capitano",
+    "gender": "m",
     "descriptions": [
       "capitano d'amministrazione dei C.d.A. poi maggiore"
     ],
@@ -4840,6 +5094,7 @@
   },
   "BARRALIS, ADRIANO": {
     "id": "barralis-adriano",
+    "gender": "m",
     "descriptions": [
       "notaio nizzardo (vedi vol. II)"
     ],
@@ -4854,6 +5109,7 @@
   },
   "BARRILE, VINCENZO": {
     "id": "barrile-vincenzo",
+    "gender": "m",
     "descriptions": [
       "massone aderente al Grande Oriente palermitano"
     ],
@@ -4868,6 +5124,7 @@
   },
   "BARRILLI, ANTON GIULIO": {
     "id": "barrili-anton",
+    "gender": "m",
     "descriptions": [
       "nato a Savona nel 1836 fu collaboratore e direttore de Il Diritto. Scrittore, commediografo, conferenziere di successo, più tardi fu deputato e docente di letteratura italiana nell'ateneo genovese",
       "(1836-1918), fu sempre un «garibaldino ortodosso» e in questi anni direttore de Il Movimento e non de Il Diritto, come è scritto, per evidente errore, nella nota del vol. VI, Al quale si rimanda",
@@ -4934,6 +5191,7 @@
   },
   "BARRIOS, GERARDO": {
     "id": "barrios-gerardo",
+    "gender": "m",
     "descriptions": [
       "presidente della Repubblica di San Salvador, aveva dato un forte impulso alle riforme interne; rieletto nel 1860, si proclamò dittatore, ma nel 1862 fu costretto a rifugiarsi in Nicaragua; continuando a cospirare per il ritorno in patria, fu consegnato alle autorità salvadoregne, portato davanti ad un consiglio di guerra, condannato a morte e fucilato (aprile 1865)"
     ],
@@ -4948,6 +5206,7 @@
   },
   "BARSANTI, PIETRO": {
     "id": "barsanti-pietro",
+    "gender": "m",
     "descriptions": [
       "condannato a morte per aver partecipato ai movimenti msurrezionali dell'estate 1870"
     ],
@@ -4963,6 +5222,7 @@
   },
   "BARSANTI, famiglia": {
     "id": "barsanti-anonimo",
+    "gender": "m",
     "descriptions": [
       "famiglia"
     ],
@@ -4977,6 +5237,7 @@
   },
   "BARTENSI, ALESSANDRO": {
     "id": "bartensi-alessandro",
+    "gender": "m",
     "descriptions": [
       "gli viene rifiutato l'arruolamento nel C.V.I. perché troppo giovane"
     ],
@@ -4989,10 +5250,11 @@
       }
     ]
   },
-  "BARTHOLDI, FRÉDÉRIC-AUGUSTE (1834-1904)": {
+  "BARTHOLDI, FRÉDÉRIC-AUGUSTE": {
     "id": "bartholdi-frédéric-auguste",
+    "gender": "m",
     "descriptions": [
-      "scultore, fu ufficiale di Garibaldi durante la guerra franco-prussiana"
+      "(1834-1904) scultore, fu ufficiale di Garibaldi durante la guerra franco-prussiana"
     ],
     "occurrences": [
       {
@@ -5005,6 +5267,7 @@
   },
   "BARTLETT": {
     "id": "bartlett-anonimo",
+    "gender": "m",
     "descriptions": [
       "corrispondente di Teodoro Riley a Boston"
     ],
@@ -5019,6 +5282,7 @@
   },
   "BARTOLI, DOMENICO": {
     "id": "bartoli-domenico",
+    "gender": "m",
     "descriptions": [
       "rivoluzionario nel 1848; nel 1860 presidente del comitato rivoluzionano e poi governatore di Girgenti. Procuratore generale della Cassazione di Palermo, morì nel 1897."
     ],
@@ -5033,6 +5297,7 @@
   },
   "BARTOLI, FRANCESCO MARIA": {
     "id": "bartoli-francesco",
+    "gender": "m",
     "descriptions": [
       "fiorentino, reduce di Aspromonte, è legato a G. Dolfi e ha una parte di rilievo nell'Associazione democratica di Firenze"
     ],
@@ -5049,6 +5314,7 @@
   },
   "BARTOLOMEI PALLI, ANGELICA": {
     "id": "bartolomei-angelica",
+    "gender": "f",
     "descriptions": [
       "(1798-1875) di famiglia greca sposò Ludovico Bartolomei (o Bartolommei), patriota toscano. Poetessa estemporanea di una certa fama cantò nei suoi versi Il desiderio di libertà della sua terra e dell'Italia. Morto il manto e disperso il patrimonio per l'impegno patriottico si ritirò a Livorno raccogliendo intorno a lei i più significativi esponenti della democrazia livornese"
     ],
@@ -5063,6 +5329,7 @@
   },
   "BARTOLOMEI, ANDREA": {
     "id": "bartolomei-andrea",
+    "gender": "m",
     "descriptions": [
       "gonfaloniere di Arezzo"
     ],
@@ -5077,6 +5344,7 @@
   },
   "BASCHIERI, ANTONIO": {
     "id": "baschieri-antonio",
+    "gender": "m",
     "descriptions": [
       "modenese, presidente di un comitato elettorale che offri a Garibaldi la candidatura alla Camera"
     ],
@@ -5091,6 +5359,7 @@
   },
   "BASILE, ACHILLE": {
     "id": "basile-achille",
+    "gender": "m",
     "descriptions": [
       "(S. Angelo di Brolo Messina-Venezia 1893), si uni a Garibaldi nel 1860 entrando poi nel 1861 nell'amministrazione dello Stato. Successivamente prefetto e senatore"
     ],
@@ -5105,6 +5374,7 @@
   },
   "BASILE, GIUSEPPE": {
     "id": "basile-giuseppe",
+    "gender": "m",
     "descriptions": [
       "medico, fece parte del collegio che tenne in cura Garibaldi al Varignano e successivamente, lasciandoci una dettagliata relazione del decorso dell'infermità dell'eroe",
       "vedi vol. VII",
@@ -5154,6 +5424,7 @@
   },
   "BASINI, G. M.": {
     "id": "basini-g.",
+    "gender": "m",
     "descriptions": [
       "piacentino, fu tra i promotori di un programma di sviluppo della marina militare e civile"
     ],
@@ -5168,6 +5439,7 @@
   },
   "BASSANESI": {
     "id": "bassanesi-capitano",
+    "gender": "m",
     "descriptions": [
       " capitano, comandante la compagma delle mitragliatrici dell'armata dei Vosgi"
     ],
@@ -5182,6 +5454,7 @@
   },
   "BASSANO, ANTONIO": {
     "id": "bassano-antonio",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -5194,6 +5467,7 @@
   },
   "BASSI, MEDARDO": {
     "id": "bassi-medardo",
+    "gender": "m",
     "descriptions": [
       "sottotenente dell'E.M."
     ],
@@ -5208,6 +5482,7 @@
   },
   "BASSI, UGO": {
     "id": "bassi-ugo",
+    "gender": "m",
     "descriptions": [
       "(1801-1849), barnabita, fucilato dagli austriaci (vedi vol. II)",
       "(1801-1849) vedi vol. II",
@@ -5259,6 +5534,7 @@
   },
   "BASSINI, ANGELO": {
     "id": "bassini-angelo",
+    "gender": "m",
     "descriptions": [
       "(1815-1889), patriota lombardo (vedi vol. II)",
       "(Pavia 1815-ivi 1888) capitano dei C.d.A. e dell'esercito della Lega"
@@ -5285,6 +5561,7 @@
   },
   "BASSO, CASIMIRO": {
     "id": "basso-casimiro",
+    "gender": "m",
     "descriptions": [
       "parente di Giovanni, vedi vol. VII, 1221"
     ],
@@ -5299,6 +5576,7 @@
   },
   "BASSO, GIOVANNI": {
     "id": "basso-giovanni",
+    "gender": "m",
     "descriptions": [
       "marinaio della Carmen e del Commonwealth nei viaggi nel Pacifico e nell'Atlantico nel 1852 e nel 1853, poi segretario di Garibaldi",
       "(1824-1884), in questo periodo fu tra i familiari di Garibaldi, vivendo a Caprera e svolgendo le funzioni di segretario del generale, (vedasi voll. III e IV)",
@@ -5460,6 +5738,7 @@
   },
   "BASTINI, GIROLAMO FRANCESCO": {
     "id": "bastini-girolamo",
+    "gender": "m",
     "descriptions": [
       "italiano di Montevideo, aveva accettato di servire in armi la Repubblica riograndense, ma, ricevuto un grado di ufficiale, si era dimesso allegando motivi di salute"
     ],
@@ -5474,6 +5753,7 @@
   },
   "BASUALD": {
     "id": "basuald-anonimo",
+    "gender": "m",
     "descriptions": [
       "capitano uruguaiano in servizio nella zona di Salto"
     ],
@@ -5489,6 +5769,7 @@
   },
   "BATLLE Y GRAU, LORENZO": {
     "id": "batlle-lorenzo-3",
+    "gender": "m",
     "descriptions": [
       "colonnello uruguaiano, ministro della guerra e marina 1847-1",
       "colonnelo uruguaiano (vedi vol. I)",
@@ -5528,6 +5809,7 @@
   },
   "BATTAGLIOLI, GIULIETTA": {
     "id": "battaglioli-giulieta",
+    "gender": "f",
     "descriptions": [],
     "occurrences": [
       {
@@ -5540,6 +5822,7 @@
   },
   "BATTERSBY": {
     "id": "battersby-anonimo",
+    "gender": "m",
     "descriptions": [
       "colonnello"
     ],
@@ -5554,6 +5837,7 @@
   },
   "BATTHIANY, LAJOS": {
     "id": "batthiany-lajos",
+    "gender": "m",
     "descriptions": [
       "(1806-1849), uomo politico ungherese"
     ],
@@ -5568,6 +5852,7 @@
   },
   "BAUDIN, JEAN-BAPTISTE-ALPHONSE-VICTOR": {
     "id": "baudin-jean-baptiste-alphonse-victor",
+    "gender": "m",
     "descriptions": [
       "(1811-1851) uomo politico francese ucciso sulle barricate durante il colpo di Stato di Luigi Napoleone"
     ],
@@ -5582,6 +5867,7 @@
   },
   "BAUME, ALBERT": {
     "id": "baume-albert",
+    "gender": "m",
     "descriptions": [
       "direttore del giornale francese Rappel de Provence",
       "direttore del giornale Rappel de Prouence"
@@ -5602,10 +5888,11 @@
       }
     ]
   },
-  "BAUME, padre di Albert": {
+  "BAUME": {
     "id": "baume-padre",
+    "gender": "m",
     "descriptions": [
-      "rappresentante del popolo di Tolosa nel 1848"
+      "padre di Albert, rappresentante del popolo di Tolosa nel 1848"
     ],
     "occurrences": [
       {
@@ -5618,6 +5905,7 @@
   },
   "BAUMÈS": {
     "id": "baumès-anonimo",
+    "gender": "m",
     "descriptions": [
       "Vicemtendente dell'armata dei Vosgi"
     ],
@@ -5632,6 +5920,7 @@
   },
   "BAUZÁ, RUFINO": {
     "id": "bauzá-rufino",
+    "gender": "m",
     "descriptions": [
       "gen. uruguaiano, mimstro della guerra e marina 1844-1"
     ],
@@ -5681,11 +5970,10 @@
       }
     ]
   },
-  "BAVERI": {
+  "BAVERI, ELISA": {
     "id": "baveri-anonimo",
-    "descriptions": [
-      "ELISA"
-    ],
+    "gender": "f",
+    "descriptions": [],
     "occurrences": [
       {
         "volume": 7,
@@ -5697,6 +5985,7 @@
   },
   "BAY, ENRICO": {
     "id": "bay-enrico",
+    "gender": "m",
     "descriptions": [
       "direttore del giornale della democrazia palermitana L'Aspromonte, che uscì dal 17 dicembre del 1862 all'aprile-maggio 1863, fu presente attivamente nell'iniziativa del partito d'azione in quella città e tra i fondatori dell'Associazione democratica italiana di Palermo"
     ],
@@ -5711,6 +6000,7 @@
   },
   "BAZAINE, FRANÇOIS-ACHILLE": {
     "id": "bazaine-françois-achille",
+    "gender": "m",
     "descriptions": [
       "(1811-1888), maresciallo di Francia, comandante il corpo di spedizione in Messico"
     ],
@@ -5726,6 +6016,7 @@
   },
   "BAZANCOURT, CESAT LECAT": {
     "id": "bazancourt-cesat",
+    "gender": "m",
     "descriptions": [
       "barone di"
     ],
@@ -5740,6 +6031,7 @@
   },
   "BEALES, EDMOND": {
     "id": "beales-edmond",
+    "gender": "m",
     "descriptions": [
       "(1803-1881), avvocato inglese di orientamento radicale, nel 1863 si era battuto per la causa polacca; nel 1864 divenne noto al grosso pubblico per aver sostenuto, al tempo della visita di Garibaldi in Inghilterra, il diritto dei Londinesi di incontrarlo a Primrose Hill. Fu poi a capo della Reform League e si batté per il raggiungimento del suffragio universale",
       "(1803-1881), avvocato inglese di orientamento radicale, 7"
@@ -5762,6 +6054,7 @@
   },
   "BEAN": {
     "id": "bean-anonimo",
+    "gender": "m",
     "descriptions": [
       "personaggio non identificato: recapita a Speranza von Schwartz una lettera di Garibaldi"
     ],
@@ -5776,6 +6069,7 @@
   },
   "BEAUGRAND": {
     "id": "beaugrand-comandante",
+    "gender": "m",
     "descriptions": [
       "comandante dell'Emma, cutter di proprietà di Alessandro Dumas"
     ],
@@ -5790,6 +6084,7 @@
   },
   "BECCARIA, CESARE": {
     "id": "beccaria-cesare",
+    "gender": "m",
     "descriptions": [
       "(Milano 1738-ivi 1794) fece parte del gruppo dei giovani intellettuali raccolti intorno a Il Caffè; per la sua opera Dei delitti e delle pene fu considerato tra i padri della moderna civiltà giuridica",
       "marchese di (1738-1794), giurista"
@@ -5811,6 +6106,7 @@
   },
   "BECCARIA, GIANTOMASO": {
     "id": "beccaria-giantomaso",
+    "gender": "m",
     "descriptions": [
       "presidente del Circolo operaio di Torino"
     ],
@@ -5825,6 +6121,7 @@
   },
   "BECHI PAGANINI, GIULIETTA": {
     "id": "bechi-giulietta",
+    "gender": "f",
     "descriptions": [
       "vedova di Stanislao, nel 1864 chiese per sé e per i figli la cittadinanza polacca che le fu concessa ma che non poté mai ottenere per la vittoria della reazione"
     ],
@@ -5840,6 +6137,7 @@
   },
   "BECHI, STANISLAO": {
     "id": "bechi-stanislao",
+    "gender": "m",
     "descriptions": [
       "(1828-1863), toscano, volontario nel 1848 a Ourtatone e Montanara, fu poi ufficiale nell'esercito del Granducato. Partecipò alla campagna del 1859 inquadrato con i Francesi. Arruolato con il grado di colonnello dal Comitato nazionale polacco di Parigi, raggiunse Varsavia a fine agosto 1863 e subito si mise a disposizione degli insorti; catturato dai Russi l'8 dicembre, fu giudicato da una corte marziale e condannato a morte. La sentenza fu eseguita il 17 dicembre 1863",
       "(1828-1863), colonnello, accorso in Polonia per difendere la rivoluzione, catturati dai Russi, processato e infine giustiziato Il 23 dicembre 1863. La sua vicenda ispira un quadro dell'Ademollo (vedi anche Il vol. IX)"
@@ -5864,6 +6162,7 @@
   },
   "BECKER, JOHANN PHILIP": {
     "id": "becker-johann",
+    "gender": "m",
     "descriptions": [
       "(Frankenthal 19 marzo 1809-Genf, 7 dicembre 1886), politico e pubblicista di tendenze radicali, attivo fin dagli anni Trenta nel movimento democratico tedesco. Nel 1860 aveva conosciuto Garibaldi a Genova e lo aveva poi raggiunto a Napoli. Nel 1864 fu tra i promotori e diffusori in Germania della Associazione Internazionale dei lavoratori (I Internazionale)"
     ],
@@ -5878,6 +6177,7 @@
   },
   "BEDESCHI, FRANCESCO": {
     "id": "bedeschi-francesco",
+    "gender": "m",
     "descriptions": [
       "genovese, esponente dei Carabinieri mobili"
     ],
@@ -5892,6 +6192,7 @@
   },
   "BEDESCHI, LEOPOLDO": {
     "id": "bedeschi-leopoldo",
+    "gender": "m",
     "descriptions": [
       "si distinse durante la battaglia di Mentana"
     ],
@@ -5906,6 +6207,7 @@
   },
   "BEDFORD": {
     "id": "bedford-anonimo",
+    "gender": "m",
     "descriptions": [
       "signorina inglese"
     ],
@@ -5920,6 +6222,7 @@
   },
   "BEDINI, GAETANO": {
     "id": "bedini-gaetano",
+    "gender": "m",
     "descriptions": [
       "internunzio apostolico a Rio de Janeiro con giurisdizione anche sui paesi rioplatensi",
       "nunzio apostolico a Rio de Janeiro nel 1847."
@@ -5941,6 +6244,7 @@
   },
   "BEGHELLI, GIUSEPPE": {
     "id": "beghelli-giuseppe",
+    "gender": "m",
     "descriptions": [
       "direttore del giornale democrazia"
     ],
@@ -5956,6 +6260,7 @@
   },
   "BEJAR, JOSÉ DE": {
     "id": "bejar-josé",
+    "gender": "m",
     "descriptions": [
       "colonnello uruguaiano, ministro delle finanze (20 ottobre 1845-29 dicembre 1846) e ad interim di Governo (5 dicembre 1845-4 luglio 1847)"
     ],
@@ -5970,6 +6275,7 @@
   },
   "BELGRANO, GIUSEPPE CARLO AGOSTINO": {
     "id": "belgrano-giuseppe-2",
+    "gender": "m",
     "descriptions": [
       "(1806-1883), medico e vecchio compagno d'arme di Garibaldi, vedi anche voll. II e III"
     ],
@@ -5990,6 +6296,7 @@
   },
   "BELLAI, GIOVANNA": {
     "id": "bellai-anonimo",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -6002,6 +6309,7 @@
   },
   "BELLAZZI, FEDERICO": {
     "id": "bellazzi-federico-2",
+    "gender": "m",
     "descriptions": [
       "(Milano 1825-Firenze 1867) segretario del governo provvisorio milanese nel 1848. Segretario di Garibaldi e Bertani. Poi deputato e prefetto; morì suicida (cfr. vol. VI)",
       "nato a Milano nel 1825. A partire dal 1859 si avvicinò a Garibaldi che lo volle come segretario e factotum del Comitato Centrale di Provvedimento per Roma e Venezza, fu da alcuni considerato uomo di Rattazzi. Morì suicida nel 1867, dopo essere stato allontanato dal Gualterio dall'incarico di prefetto di Belluno ottenuto da Rattazzi",
@@ -6155,6 +6463,7 @@
   },
   "BELLETTI, LUIGI": {
     "id": "belletti-luigi",
+    "gender": "m",
     "descriptions": [
       "di Crema"
     ],
@@ -6169,6 +6478,7 @@
   },
   "BELLISSONI, AURELIO": {
     "id": "bellissoni-aurelio",
+    "gender": "m",
     "descriptions": [
       "furiere maggiore nei C.d.A."
     ],
@@ -6183,6 +6493,7 @@
   },
   "BELLONI, E": {
     "id": "belloni-e",
+    "gender": "m",
     "descriptions": [
       "padre di Ernesto"
     ],
@@ -6197,6 +6508,7 @@
   },
   "BELLONI, ERNESTO": {
     "id": "belloni-ernesto",
+    "gender": "m",
     "descriptions": [
       "volontario, caduto durante la Campagna del 1866"
     ],
@@ -6211,6 +6523,7 @@
   },
   "BELLUOMINI, EUGENIO": {
     "id": "belluomini-eugenio",
+    "gender": "m",
     "descriptions": [
       "livornese, aveva conoscmto Garibaldi a Montevideo nel 1842.",
       "(vedi vol. I)"
@@ -6233,6 +6546,7 @@
   },
   "BELLUZZI, GAETANO": {
     "id": "belluzzi-gaetano",
+    "gender": "m",
     "descriptions": [
       "capitano reggente della Repubblica di San Marino"
     ],
@@ -6248,6 +6562,7 @@
   },
   "BELSH": {
     "id": "belsh-anonimo",
+    "gender": "m",
     "descriptions": [
       "nome che sull'originale d'altra mano risulta di incertissima lettura"
     ],
@@ -6262,6 +6577,7 @@
   },
   "BELTRANDI, CARLO": {
     "id": "beltrandi-carlo",
+    "gender": "m",
     "descriptions": [
       "piemontese, aveva fatto le campagne del 1848 e 1849, quella di Crimea e del 1859. Nel 1862 era vice comandante della Guardia Nazionale di Gallarate"
     ],
@@ -6277,6 +6593,7 @@
   },
   "BENAGLIA, BARTOLOMEO": {
     "id": "benaglia-bartolomeo",
+    "gender": "m",
     "descriptions": [
       "sindaco di Monza"
     ],
@@ -6292,6 +6609,7 @@
   },
   "BENCH, ANTHONY": {
     "id": "bench-anthony",
+    "gender": "m",
     "descriptions": [
       "comandante del distaccamento inglese che partecipò alla spedizione sul Rio Uruguay (1845-1846)"
     ],
@@ -6306,6 +6624,7 @@
   },
   "BENEDETTI, ANDREA": {
     "id": "benedetti-andrea",
+    "gender": "m",
     "descriptions": [],
     "occurrences": [
       {
@@ -6318,6 +6637,7 @@
   },
   "BENEDINI, famiglia": {
     "id": "benedini-anonimo",
+    "gender": "m",
     "descriptions": [
       "famiglia"
     ],
@@ -6332,6 +6652,7 @@
   },
   "BENETTINI, CARLOTTA": {
     "id": "benettini-carlotta",
+    "gender": "f",
     "descriptions": [
       "madre di Carlo Martini, combattente alla battaglia del Volturno, nel 1860 la troviamo attiva nelle file del movimenro democratico femminile genovese. Ardente mazziniana, fu in corrispondenza con Mazzini, e dirigente del Comitato Femminile Genovese"
     ],
@@ -6346,6 +6667,7 @@
   },
   "BENITES, JOSÉ": {
     "id": "benites-josé",
+    "gender": "m",
     "descriptions": [
       "argentino, comandante delle guardie civiche di Gualeguaychu"
     ],
@@ -6360,6 +6682,7 @@
   },
   "BENNICI, GIUSEPPE": {
     "id": "bennici-giuseppe",
+    "gender": "m",
     "descriptions": [
       "(17 novembre 1841 - San Giorgio a Cremano, 15 luglio 1911), tra i volontari del 1860, passato nell'esercito regolare, disertò in occasione di Aspromonte, unendosi a Garibaldi a Catania. Imprigionato e condannato per tradimento alla pena di morte, poi commutata nei lavori forzati e successivamente nel carcere a vita, fu in realtà rimesso in libertà nel 1865 e fu di nuovo tra i volontari garibaldini nel 1866 e nel 1867.",
       "(1841-1911), (vedi il vol. VIII)",
@@ -6400,6 +6723,7 @@
   },
   "BENNICI, signora": {
     "id": "bennici-signora",
+    "gender": "f",
     "descriptions": [
       "madre di Giuseppe Bennici, garibaldino nel 1860 e poi passato tra le file dell'Esercito, che abbandonò in occasione dei fatti di Aspromonte. Arrestato, fu condannato per tradimento"
     ],
@@ -6414,6 +6738,7 @@
   },
   "BENTIVEGNA, GIUSEPPE": {
     "id": "bentivegna-giuseppe",
+    "gender": "m",
     "descriptions": [
       "possidente, nato a Corleone. Con altri membri della sua famiglia si impegnò nella lotta antiborbonica e nel 1859 fu condannato a trenta anni di carcere, ma fu liberato dalle vittorie garibaldine del 1860, Nel 1862 presidente della Società Unitaria di Corleone fu attivissimo organizzatore dell'impresa di Aspromonte, assumendo col grado di colonnello il comando del II Reggimento della Legione Romana. Arrestato ad Aspromonte"
     ],
@@ -6433,6 +6758,7 @@
   },
   "BENTIVOGLIO, STANISLAO": {
     "id": "bentivoglio-stanislao",
+    "gender": "m",
     "descriptions": [
       "cognato di Alessandro Walewski"
     ],
@@ -6447,6 +6773,7 @@
   },
   "BENZONI, LUIGI": {
     "id": "benzoni-luigi",
+    "gender": "m",
     "descriptions": [
       "sacerdote lombardo di sentimenti liberali, parroco di San Fiorano"
     ],
@@ -6461,6 +6788,7 @@
   },
   "BEOLCHI, PIETRO": {
     "id": "beolchi-pietro",
+    "gender": "m",
     "descriptions": [
       "vicesindaco di Maleo, in provincia di Milano"
     ],
@@ -6475,6 +6803,7 @@
   },
   "BERBOTTA": {
     "id": "berbotta-anonimo",
+    "gender": "m",
     "descriptions": [
       "compagno d'armi di Garibaldi"
     ],
@@ -6489,6 +6818,7 @@
   },
   "BERCHET, GIOVANNI": {
     "id": "berchet-giovanni",
+    "gender": "m",
     "descriptions": [
       "(Milano 1783-Torino 1851) poeta romantico e patriota"
     ],
@@ -6503,6 +6833,7 @@
   },
   "BEREGUARDI, MARIA STUARDA": {
     "id": "bereguardi-maria",
+    "gender": "f",
     "descriptions": [
       "fu una delle più affezionate amiche di Garibaldi e tra le promotrici del Comitato filantropico femminile",
       "vecchia amica di Garibaldi, era stata tra le promotrici dell'Associazione Filantropica Femminile, vedi anche vol. VI",
@@ -6533,6 +6864,7 @@
   },
   "BERETTA, ANTONIO": {
     "id": "beretta-antonio",
+    "gender": "m",
     "descriptions": [
       "(1808-1891), sindaco di Milano dal 1860, era stato membro del Governo provvisorio lombardo nel 1848."
     ],
@@ -6547,6 +6879,7 @@
   },
   "BERETTA, LUIGI": {
     "id": "beretta-luigi",
+    "gender": "m",
     "descriptions": [
       "O BERRETTA, pavese, fu forse tra i combattenti garibaldini nel 1860 (una lettera del settembre di quell'anno lo raccomanda a Mauro Macchi perché Io faccia partire per la Sicilia). Nel 1862, essendo Garibaldi in visita a Pavia, in un'adunanza dei circoli operai e delle società democratiche, aveva sollecitato l'eroe a operare per il richiamo in Italia di Mazzini, col quale era da tempo in collegamento Nel 1863 intensificò ulteriormente i suoi rapporti con l'esule e fu presso di lui a Lugano, ma negli anni successivi si orientò verso l'azione di promozione e di organizzazione del movimento operaio"
     ],
@@ -6561,6 +6894,7 @@
   },
   "BERETTO": {
     "id": "beretto-anonimo",
+    "gender": "m",
     "descriptions": [
       "ufficiale garibaldino"
     ],

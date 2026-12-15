@@ -1,0 +1,23 @@
+{
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Menegat, Carla",
+      "affiliation": "Instituto Federal Sul-rio-grandense (IFSul)",
+      "orcid": "0000-0001-7602-6416"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "title": "Garibaldi's Letters: prototype digital scholarly edition",
+  "description": "<p>Prototype digital scholarly edition of Giuseppe Garibaldi's correspondence, with TEI encoding, indexes and RDF data. Developed at the University of Bologna (Digital Humanities and Digital Knowledge), 2024/25.</p>",
+  "keywords": [
+    "Digital Humanities",
+    "digital scholarly edition",
+    "TEI",
+    "Giuseppe Garibaldi",
+    "correspondence",
+    "RDF"
+  ]
+}
